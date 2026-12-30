@@ -1,601 +1,601 @@
 rep,pkg,before,design,elapsed
-1,gtable,nothing loaded before,prototype,0.120537
-1,gtable,imports loaded before,prototype,0.0145409
-1,gtable,imports loaded before,today,0.018406
-1,tidyselect,nothing loaded before,prototype,0.168927
-1,gtable,package and imports loaded before,today,0.000742568
-1,gtable,package loaded before,today,0.000461249
-1,gtable,package and imports loaded before,prototype,0.000643253
-1,tidyselect,imports loaded before,prototype,0.00576496
-1,tidyselect,imports loaded before,today,0.0121776
-1,tidyselect,package loaded before,today,0.00347625
-1,tidyselect,called once before,prototype,0.000269175
-1,tidyselect,package and imports loaded before,prototype,0.00306082
-1,gtable,called once before,prototype,5.07832e-05
-1,tidyselect,called once before,today,0.000621266
-1,gtable,called once before,today,0.000135318
-1,tidyselect,package loaded before,prototype,0.0364852
-1,tidyselect,package and imports loaded before,today,0.00306491
-1,gtable,nothing loaded before,today,0.0201298
-1,tidyselect,nothing loaded before,today,0.00899307
-1,gtable,package loaded before,prototype,0.000465393
-2,gtable,package loaded before,prototype,0.000473022
-2,tidyselect,package and imports loaded before,today,0.00315569
-2,gtable,nothing loaded before,prototype,0.223564
-2,gtable,package and imports loaded before,prototype,0.00053072
-2,tidyselect,package and imports loaded before,prototype,0.00230551
-2,tidyselect,called once before,prototype,0.000374794
-2,tidyselect,nothing loaded before,today,0.0123942
-2,tidyselect,package loaded before,today,0.00334594
-2,gtable,package loaded before,today,0.000477404
-2,tidyselect,imports loaded before,today,0.00923611
-2,tidyselect,called once before,today,0.00060328
-2,tidyselect,nothing loaded before,prototype,0.160371
-2,gtable,imports loaded before,prototype,0.0149031
-2,gtable,called once before,prototype,5.36442e-05
-2,gtable,imports loaded before,today,0.0175637
-2,gtable,package and imports loaded before,today,0.000607461
-2,gtable,nothing loaded before,today,0.0180445
-2,tidyselect,package loaded before,prototype,0.0311215
-2,gtable,called once before,today,0.000119148
-2,tidyselect,imports loaded before,prototype,0.00653553
-3,gtable,package loaded before,today,0.000486355
-3,gtable,called once before,today,8.4329e-05
-3,gtable,nothing loaded before,prototype,0.157149
-3,tidyselect,package loaded before,today,0.00329179
-3,tidyselect,nothing loaded before,prototype,0.194579
-3,tidyselect,package loaded before,prototype,0.0408249
-3,gtable,imports loaded before,prototype,0.0120869
-3,gtable,nothing loaded before,today,0.0235515
-3,gtable,package loaded before,prototype,0.000587463
-3,gtable,imports loaded before,today,0.0162502
-3,tidyselect,called once before,today,0.000563421
-3,gtable,package and imports loaded before,prototype,0.000670671
-3,tidyselect,called once before,prototype,0.000426769
-3,tidyselect,package and imports loaded before,prototype,0.0033524
-3,tidyselect,package and imports loaded before,today,0.00319567
-3,tidyselect,imports loaded before,today,0.00844852
-3,tidyselect,imports loaded before,prototype,0.00620031
-3,gtable,package and imports loaded before,today,0.000491848
-3,tidyselect,nothing loaded before,today,0.00911403
-3,gtable,called once before,prototype,5.96046e-05
-4,tidyselect,package loaded before,prototype,0.0298016
-4,tidyselect,called once before,today,0.000558967
-4,tidyselect,nothing loaded before,prototype,0.164447
-4,gtable,package and imports loaded before,today,0.000485581
-4,tidyselect,imports loaded before,prototype,0.00558257
-4,gtable,imports loaded before,today,0.0155805
-4,gtable,nothing loaded before,today,0.018535
-4,gtable,called once before,prototype,5.81741e-05
-4,gtable,nothing loaded before,prototype,0.136356
-4,tidyselect,nothing loaded before,today,0.00828386
-4,gtable,called once before,today,0.000184933
-4,tidyselect,package loaded before,today,0.00271834
-4,gtable,package and imports loaded before,prototype,0.000400543
-4,tidyselect,called once before,prototype,0.000307083
-4,gtable,imports loaded before,prototype,0.0123928
-4,tidyselect,imports loaded before,today,0.00846223
-4,tidyselect,package and imports loaded before,prototype,0.00315785
-4,gtable,package loaded before,today,0.000354296
-4,tidyselect,package and imports loaded before,today,0.00278569
-4,gtable,package loaded before,prototype,0.000537157
-5,gtable,called once before,prototype,8.63075e-05
-5,tidyselect,nothing loaded before,today,0.00742408
-5,tidyselect,package and imports loaded before,today,0.00286913
-5,gtable,package and imports loaded before,today,0.000491336
-5,tidyselect,called once before,prototype,0.000340939
-5,tidyselect,package loaded before,prototype,0.0387363
-5,tidyselect,package and imports loaded before,prototype,0.00270343
-5,tidyselect,nothing loaded before,prototype,0.135739
-5,gtable,package loaded before,today,0.000382656
-5,gtable,nothing loaded before,prototype,0.183839
-5,gtable,nothing loaded before,today,0.0172577
-5,gtable,imports loaded before,prototype,0.0150604
-5,gtable,package loaded before,prototype,0.00050211
-5,tidyselect,package loaded before,today,0.00308227
-5,tidyselect,imports loaded before,today,0.0104057
-5,gtable,called once before,today,0.000124518
-5,gtable,package and imports loaded before,prototype,0.00037241
-5,tidyselect,called once before,today,0.000577835
-5,gtable,imports loaded before,today,0.0166512
-5,tidyselect,imports loaded before,prototype,0.00522327
-6,gtable,package loaded before,prototype,0.000520706
-6,gtable,called once before,prototype,5.79357e-05
-6,tidyselect,nothing loaded before,today,0.00842846
-6,tidyselect,imports loaded before,prototype,0.0057683
-6,gtable,package and imports loaded before,today,0.000504042
-6,tidyselect,called once before,today,0.00078238
-6,tidyselect,package loaded before,prototype,0.027663
-6,tidyselect,imports loaded before,today,0.00982214
-6,tidyselect,package and imports loaded before,today,0.00307722
-6,tidyselect,package and imports loaded before,prototype,0.0030973
-6,gtable,package and imports loaded before,prototype,0.000621557
-6,tidyselect,called once before,prototype,0.000606298
-6,tidyselect,nothing loaded before,prototype,0.136752
-6,gtable,nothing loaded before,today,0.0169983
-6,gtable,imports loaded before,prototype,0.0154402
-6,gtable,nothing loaded before,prototype,0.118752
-6,gtable,package loaded before,today,0.000719858
-6,gtable,called once before,today,9.4933e-05
-6,tidyselect,package loaded before,today,0.00329439
-6,gtable,imports loaded before,today,0.0194487
-7,tidyselect,package and imports loaded before,prototype,0.00301695
-7,gtable,imports loaded before,today,0.024813
-7,gtable,package loaded before,prototype,0.000468493
-7,tidyselect,package loaded before,today,0.00639018
-7,tidyselect,package loaded before,prototype,0.0312877
-7,gtable,called once before,prototype,8.08239e-05
-7,gtable,package and imports loaded before,today,0.000437304
-7,gtable,imports loaded before,prototype,0.0213337
-7,tidyselect,called once before,today,0.00045256
-7,gtable,package loaded before,today,0.000387175
-7,tidyselect,nothing loaded before,prototype,0.144319
-7,gtable,package and imports loaded before,prototype,0.000598192
-7,tidyselect,package and imports loaded before,today,0.00443913
-7,tidyselect,called once before,prototype,0.000338316
-7,gtable,nothing loaded before,prototype,0.114868
-7,tidyselect,nothing loaded before,today,0.00949496
-7,tidyselect,imports loaded before,today,0.00884221
-7,tidyselect,imports loaded before,prototype,0.00462174
-7,gtable,called once before,today,0.000151364
-7,gtable,nothing loaded before,today,0.0250309
-8,gtable,called once before,prototype,9.89437e-05
-8,tidyselect,package loaded before,prototype,0.0441277
-8,gtable,imports loaded before,prototype,0.0151548
-8,gtable,nothing loaded before,today,0.0171211
-8,gtable,imports loaded before,today,0.0262073
-8,tidyselect,called once before,today,0.00058234
-8,gtable,package and imports loaded before,today,0.000475822
-8,gtable,package and imports loaded before,prototype,0.000640869
-8,tidyselect,called once before,prototype,0.000611067
-8,tidyselect,nothing loaded before,today,0.0108664
-8,tidyselect,imports loaded before,prototype,0.00501895
-8,tidyselect,imports loaded before,today,0.0142341
-8,gtable,nothing loaded before,prototype,0.150396
-8,gtable,package loaded before,today,0.000552731
-8,tidyselect,nothing loaded before,prototype,0.177076
-8,tidyselect,package loaded before,today,0.00288857
-8,gtable,called once before,today,0.00016636
-8,tidyselect,package and imports loaded before,prototype,0.00257087
-8,gtable,package loaded before,prototype,0.000520468
-8,tidyselect,package and imports loaded before,today,0.00310186
-9,gtable,imports loaded before,today,0.0266457
-9,tidyselect,imports loaded before,today,0.00882772
-9,tidyselect,package loaded before,today,0.00499342
-9,tidyselect,imports loaded before,prototype,0.00801921
-9,gtable,imports loaded before,prototype,0.0207324
-9,gtable,package loaded before,today,0.000446277
-9,tidyselect,nothing loaded before,today,0.00922199
-9,tidyselect,package and imports loaded before,today,0.00489322
-9,tidyselect,called once before,today,0.000595274
-9,tidyselect,package loaded before,prototype,0.0308995
-9,tidyselect,nothing loaded before,prototype,0.139914
-9,gtable,nothing loaded before,prototype,0.187038
-9,tidyselect,called once before,prototype,0.000358582
-9,gtable,package and imports loaded before,prototype,0.000627041
-9,tidyselect,package and imports loaded before,prototype,0.00288415
-9,gtable,package and imports loaded before,today,0.00066107
-9,gtable,package loaded before,prototype,0.000671148
-9,gtable,called once before,prototype,5.88894e-05
-9,gtable,called once before,today,0.000145186
-9,gtable,nothing loaded before,today,0.0181109
-10,gtable,nothing loaded before,today,0.0228967
-10,tidyselect,called once before,today,0.000632725
-10,gtable,imports loaded before,prototype,0.0121114
-10,tidyselect,package loaded before,today,0.00290617
-10,gtable,package and imports loaded before,today,0.000541558
-10,gtable,package loaded before,prototype,0.000499487
-10,gtable,nothing loaded before,prototype,0.122751
-10,gtable,package and imports loaded before,prototype,0.000493526
-10,tidyselect,called once before,prototype,0.000336409
-10,gtable,called once before,today,0.000373288
-10,tidyselect,package and imports loaded before,today,0.0047722
-10,gtable,imports loaded before,today,0.0204809
-10,tidyselect,imports loaded before,prototype,0.00584865
-10,tidyselect,package loaded before,prototype,0.0399015
-10,tidyselect,nothing loaded before,today,0.00842643
-10,tidyselect,package and imports loaded before,prototype,0.00289726
-10,gtable,package loaded before,today,0.000680159
-10,tidyselect,nothing loaded before,prototype,0.155029
-10,gtable,called once before,prototype,6.74725e-05
-10,tidyselect,imports loaded before,today,0.00887742
-11,tidyselect,called once before,today,0.000516302
-11,gtable,package and imports loaded before,prototype,0.000548601
-11,gtable,package loaded before,prototype,0.000482559
-11,gtable,imports loaded before,prototype,0.0213082
-11,gtable,called once before,today,0.000138928
-11,tidyselect,nothing loaded before,prototype,0.229051
-11,gtable,called once before,prototype,8.55923e-05
-11,tidyselect,imports loaded before,prototype,0.005512
-11,gtable,package and imports loaded before,today,0.000444279
-11,gtable,imports loaded before,today,0.0189471
-11,tidyselect,package loaded before,today,0.00327107
-11,tidyselect,nothing loaded before,today,0.00883481
-11,tidyselect,called once before,prototype,0.000356913
-11,tidyselect,package loaded before,prototype,0.0319865
-11,tidyselect,package and imports loaded before,today,0.00490628
-11,gtable,nothing loaded before,prototype,0.191062
-11,tidyselect,package and imports loaded before,prototype,0.00336671
-11,gtable,package loaded before,today,0.0004556
-11,tidyselect,imports loaded before,today,0.008645
-11,gtable,nothing loaded before,today,0.0259229
-12,gtable,imports loaded before,today,0.0171747
-12,gtable,imports loaded before,prototype,0.0196645
-12,tidyselect,package and imports loaded before,prototype,0.00327539
-12,tidyselect,nothing loaded before,today,0.00932676
-12,tidyselect,package and imports loaded before,today,0.00383887
-12,gtable,package loaded before,today,0.000418971
-12,gtable,package and imports loaded before,prototype,0.000522137
-12,tidyselect,nothing loaded before,prototype,0.180856
-12,gtable,called once before,today,0.000140218
-12,tidyselect,imports loaded before,prototype,0.00859618
-12,gtable,nothing loaded before,prototype,0.165686
-12,tidyselect,package loaded before,today,0.00547313
-12,gtable,package loaded before,prototype,0.000488758
-12,gtable,called once before,prototype,8.22544e-05
-12,tidyselect,imports loaded before,today,0.0116617
-12,gtable,nothing loaded before,today,0.0215158
-12,tidyselect,called once before,today,0.00070659
-12,tidyselect,package loaded before,prototype,0.0391963
-12,gtable,package and imports loaded before,today,0.000631528
-12,tidyselect,called once before,prototype,0.000738144
-13,gtable,package loaded before,today,0.000662909
-13,gtable,nothing loaded before,today,0.0225478
-13,tidyselect,imports loaded before,prototype,0.00550938
-13,tidyselect,called once before,today,0.000535943
-13,gtable,nothing loaded before,prototype,0.157977
-13,gtable,imports loaded before,today,0.021779
-13,tidyselect,nothing loaded before,prototype,0.189016
-13,gtable,called once before,prototype,5.60284e-05
-13,tidyselect,package loaded before,today,0.00417059
-13,gtable,package and imports loaded before,today,0.000781541
-13,gtable,package loaded before,prototype,0.000558376
-13,tidyselect,called once before,prototype,0.000419378
-13,tidyselect,package loaded before,prototype,0.0364034
-13,tidyselect,package and imports loaded before,prototype,0.0025382
-13,gtable,called once before,today,0.000101272
-13,tidyselect,package and imports loaded before,today,0.00345104
-13,gtable,imports loaded before,prototype,0.0180099
-13,tidyselect,imports loaded before,today,0.0116943
-13,gtable,package and imports loaded before,prototype,0.0006423
-13,tidyselect,nothing loaded before,today,0.0113653
-14,gtable,nothing loaded before,today,0.0263068
-14,tidyselect,package loaded before,prototype,0.0381041
-14,gtable,called once before,today,0.000178536
-14,tidyselect,called once before,today,0.000597552
-14,gtable,nothing loaded before,prototype,0.186644
-14,tidyselect,nothing loaded before,prototype,0.190101
-14,tidyselect,package and imports loaded before,today,0.00452425
-14,gtable,package loaded before,prototype,0.00044632
-14,tidyselect,imports loaded before,prototype,0.00517416
-14,gtable,package and imports loaded before,today,0.000553267
-14,gtable,imports loaded before,today,0.0169267
-14,gtable,called once before,prototype,6.38962e-05
-14,tidyselect,package and imports loaded before,prototype,0.00292158
-14,gtable,package and imports loaded before,prototype,0.000542164
-14,gtable,package loaded before,today,0.0004121
-14,tidyselect,called once before,prototype,0.000392199
-14,gtable,imports loaded before,prototype,0.0145178
-14,tidyselect,imports loaded before,today,0.00842764
-14,tidyselect,package loaded before,today,0.00361509
-14,tidyselect,nothing loaded before,today,0.00920465
-15,gtable,called once before,prototype,5.76973e-05
-15,tidyselect,called once before,prototype,0.000803947
-15,gtable,nothing loaded before,today,0.0303749
-15,gtable,imports loaded before,prototype,0.0147655
-15,gtable,package and imports loaded before,prototype,0.000711441
-15,tidyselect,package loaded before,prototype,0.0329716
-15,gtable,called once before,today,0.000129456
-15,tidyselect,called once before,today,0.000823568
-15,tidyselect,nothing loaded before,today,0.00853599
-15,gtable,imports loaded before,today,0.0250252
-15,gtable,package loaded before,prototype,0.000451326
-15,gtable,nothing loaded before,prototype,0.228998
-15,tidyselect,imports loaded before,prototype,0.00568652
-15,tidyselect,package loaded before,today,0.00402583
-15,tidyselect,imports loaded before,today,0.00953639
-15,tidyselect,package and imports loaded before,prototype,0.00454211
-15,gtable,package loaded before,today,0.000678406
-15,tidyselect,package and imports loaded before,today,0.00323776
-15,tidyselect,nothing loaded before,prototype,0.155124
-15,gtable,package and imports loaded before,today,0.000550977
-16,gtable,nothing loaded before,today,0.0166519
-16,tidyselect,package and imports loaded before,today,0.00340395
-16,gtable,package loaded before,today,0.000652454
-16,gtable,nothing loaded before,prototype,0.171539
-16,tidyselect,package and imports loaded before,prototype,0.00240135
-16,tidyselect,imports loaded before,today,0.0156223
-16,gtable,package loaded before,prototype,0.000479937
-16,gtable,called once before,prototype,8.74996e-05
-16,gtable,imports loaded before,prototype,0.0157976
-16,tidyselect,called once before,prototype,0.00077796
-16,tidyselect,package loaded before,today,0.00336692
-16,gtable,package and imports loaded before,today,0.000448705
-16,tidyselect,package loaded before,prototype,0.0416925
-16,tidyselect,nothing loaded before,today,0.0112248
-16,tidyselect,nothing loaded before,prototype,0.167994
-16,gtable,called once before,today,0.000146403
-16,tidyselect,called once before,today,0.000889482
-16,gtable,package and imports loaded before,prototype,0.000513315
-16,tidyselect,imports loaded before,prototype,0.00935936
-16,gtable,imports loaded before,today,0.0189997
-17,gtable,nothing loaded before,today,0.0185724
-17,tidyselect,package loaded before,prototype,0.029103
-17,tidyselect,nothing loaded before,prototype,0.13652
-17,tidyselect,package loaded before,today,0.00273689
-17,gtable,called once before,prototype,4.79221e-05
-17,gtable,imports loaded before,today,0.0167488
-17,tidyselect,nothing loaded before,today,0.0163515
-17,gtable,imports loaded before,prototype,0.0198879
-17,tidyselect,imports loaded before,today,0.0123796
-17,gtable,package and imports loaded before,today,0.000715269
-17,gtable,nothing loaded before,prototype,0.192377
-17,gtable,called once before,today,8.90651e-05
-17,tidyselect,called once before,prototype,0.000415802
-17,gtable,package loaded before,today,0.000671837
-17,tidyselect,package and imports loaded before,today,0.00434914
-17,gtable,package and imports loaded before,prototype,0.000709534
-17,tidyselect,package and imports loaded before,prototype,0.00294614
-17,gtable,package loaded before,prototype,0.000511169
-17,tidyselect,imports loaded before,prototype,0.00686622
-17,tidyselect,called once before,today,0.000742905
-18,gtable,package and imports loaded before,prototype,0.000522852
-18,tidyselect,package and imports loaded before,prototype,0.00275826
-18,gtable,package loaded before,today,0.000622212
-18,tidyselect,package and imports loaded before,today,0.00318691
-18,gtable,nothing loaded before,prototype,0.133773
-18,tidyselect,nothing loaded before,prototype,0.160023
-18,tidyselect,called once before,today,0.000518071
-18,gtable,imports loaded before,prototype,0.0124865
-18,gtable,nothing loaded before,today,0.0213248
-18,tidyselect,imports loaded before,prototype,0.00725794
-18,tidyselect,called once before,prototype,0.000597954
-18,gtable,called once before,prototype,5.07832e-05
-18,tidyselect,package loaded before,today,0.00307842
-18,gtable,package loaded before,prototype,0.000679255
-18,gtable,called once before,today,0.000140067
-18,tidyselect,nothing loaded before,today,0.0119179
-18,gtable,package and imports loaded before,today,0.000486703
-18,gtable,imports loaded before,today,0.01825
-18,tidyselect,imports loaded before,today,0.00910533
-18,tidyselect,package loaded before,prototype,0.0327046
-19,gtable,package loaded before,prototype,0.000537395
-19,gtable,called once before,prototype,9.58443e-05
-19,tidyselect,nothing loaded before,today,0.00944984
-19,gtable,nothing loaded before,prototype,0.158552
-19,gtable,package loaded before,today,0.000760105
-19,tidyselect,package loaded before,today,0.00318788
-19,gtable,imports loaded before,prototype,0.0156162
-19,tidyselect,nothing loaded before,prototype,0.163613
-19,tidyselect,called once before,prototype,0.000311852
-19,gtable,package and imports loaded before,prototype,0.000395298
-19,tidyselect,imports loaded before,today,0.0092796
-19,tidyselect,package loaded before,prototype,0.0418777
-19,tidyselect,called once before,today,0.000490461
-19,tidyselect,imports loaded before,prototype,0.00510502
-19,gtable,imports loaded before,today,0.0184186
-19,tidyselect,package and imports loaded before,prototype,0.002882
-19,gtable,package and imports loaded before,today,0.000540373
-19,gtable,called once before,today,7.27731e-05
-19,gtable,nothing loaded before,today,0.0166464
-19,tidyselect,package and imports loaded before,today,0.00395791
-20,tidyselect,called once before,today,0.000597508
-20,gtable,nothing loaded before,today,0.0182174
-20,tidyselect,imports loaded before,today,0.0129952
-20,tidyselect,package loaded before,today,0.00418492
-20,tidyselect,nothing loaded before,prototype,0.1492
-20,tidyselect,called once before,prototype,0.000618219
-20,gtable,package loaded before,prototype,0.000519514
-20,gtable,package and imports loaded before,today,0.000468446
-20,tidyselect,package loaded before,prototype,0.0263045
-20,tidyselect,nothing loaded before,today,0.0086811
-20,gtable,package loaded before,today,0.000424764
-20,tidyselect,package and imports loaded before,today,0.00269061
-20,tidyselect,imports loaded before,prototype,0.00551772
-20,gtable,called once before,today,0.000117058
-20,gtable,nothing loaded before,prototype,0.138982
-20,gtable,imports loaded before,today,0.0165913
-20,gtable,imports loaded before,prototype,0.014432
-20,gtable,called once before,prototype,6.36578e-05
-20,gtable,package and imports loaded before,prototype,0.000437021
-20,tidyselect,package and imports loaded before,prototype,0.00253057
-21,gtable,package loaded before,prototype,0.000533819
-21,gtable,imports loaded before,today,0.0160222
-21,gtable,package and imports loaded before,today,0.000534662
-21,tidyselect,package loaded before,today,0.00289849
-21,tidyselect,package loaded before,prototype,0.0334179
-21,gtable,nothing loaded before,today,0.0196046
-21,gtable,called once before,today,0.000160962
-21,tidyselect,imports loaded before,prototype,0.00571251
-21,tidyselect,imports loaded before,today,0.00885635
-21,tidyselect,nothing loaded before,today,0.00808502
-21,gtable,package loaded before,today,0.000454572
-21,tidyselect,package and imports loaded before,prototype,0.00248337
-21,gtable,imports loaded before,prototype,0.014854
-21,tidyselect,package and imports loaded before,today,0.00320546
-21,gtable,nothing loaded before,prototype,0.141391
-21,tidyselect,called once before,today,0.000643394
-21,tidyselect,nothing loaded before,prototype,0.150178
-21,tidyselect,called once before,prototype,0.000371218
-21,gtable,called once before,prototype,5.57899e-05
-21,gtable,package and imports loaded before,prototype,0.000644684
-22,gtable,package and imports loaded before,today,0.000646533
-22,gtable,package and imports loaded before,prototype,0.000467539
-22,tidyselect,package loaded before,today,0.00340358
-22,tidyselect,imports loaded before,prototype,0.00804687
-22,tidyselect,called once before,prototype,0.000406742
-22,tidyselect,package loaded before,prototype,0.037425
-22,gtable,called once before,prototype,4.81606e-05
-22,gtable,package loaded before,prototype,0.000623465
-22,gtable,imports loaded before,prototype,0.0145175
-22,tidyselect,package and imports loaded before,prototype,0.00253987
-22,tidyselect,nothing loaded before,today,0.00904616
-22,tidyselect,package and imports loaded before,today,0.003305
-22,gtable,nothing loaded before,today,0.0187167
-22,tidyselect,nothing loaded before,prototype,0.163298
-22,tidyselect,called once before,today,0.000569195
-22,gtable,called once before,today,0.00011034
-22,gtable,imports loaded before,today,0.0237673
-22,gtable,nothing loaded before,prototype,0.126576
-22,gtable,package loaded before,today,0.000417432
-22,tidyselect,imports loaded before,today,0.00918229
-23,gtable,imports loaded before,today,0.0184259
-23,tidyselect,package loaded before,today,0.00321615
-23,gtable,nothing loaded before,today,0.0280216
-23,tidyselect,package and imports loaded before,prototype,0.00295877
-23,tidyselect,package loaded before,prototype,0.03144
-23,tidyselect,imports loaded before,prototype,0.00469589
-23,gtable,package and imports loaded before,today,0.000495243
-23,gtable,called once before,today,0.000119507
-23,tidyselect,imports loaded before,today,0.0095697
-23,gtable,nothing loaded before,prototype,0.140699
-23,tidyselect,package and imports loaded before,today,0.00272685
-23,tidyselect,called once before,prototype,0.000534058
-23,tidyselect,nothing loaded before,today,0.0122508
-23,gtable,package loaded before,today,0.000384704
-23,gtable,called once before,prototype,6.10352e-05
-23,gtable,package loaded before,prototype,0.000607967
-23,tidyselect,called once before,today,0.000773191
-23,gtable,package and imports loaded before,prototype,0.000660419
-23,gtable,imports loaded before,prototype,0.0150983
-23,tidyselect,nothing loaded before,prototype,0.166952
-24,tidyselect,imports loaded before,prototype,0.00637031
-24,gtable,imports loaded before,prototype,0.0226305
-24,tidyselect,imports loaded before,today,0.0131449
-24,tidyselect,nothing loaded before,prototype,0.180039
-24,tidyselect,package loaded before,prototype,0.0339289
-24,gtable,nothing loaded before,prototype,0.165489
-24,tidyselect,nothing loaded before,today,0.0119792
-24,tidyselect,called once before,today,0.000569144
-24,tidyselect,package and imports loaded before,today,0.00445821
-24,gtable,package loaded before,today,0.000634369
-24,tidyselect,package and imports loaded before,prototype,0.00316596
-24,gtable,imports loaded before,today,0.0168137
-24,gtable,package and imports loaded before,prototype,0.000635147
-24,tidyselect,called once before,prototype,0.000447273
-24,gtable,called once before,today,0.000105167
-24,tidyselect,package loaded before,today,0.00317026
-24,gtable,package loaded before,prototype,0.000662804
-24,gtable,nothing loaded before,today,0.0247605
-24,gtable,package and imports loaded before,today,0.000616355
-24,gtable,called once before,prototype,9.39369e-05
-25,tidyselect,package and imports loaded before,prototype,0.0041604
-25,tidyselect,called once before,today,0.000619521
-25,tidyselect,called once before,prototype,0.000406027
-25,tidyselect,package and imports loaded before,today,0.00347046
-25,tidyselect,imports loaded before,prototype,0.00567913
-25,tidyselect,imports loaded before,today,0.00870325
-25,tidyselect,package loaded before,today,0.00517769
-25,gtable,called once before,today,0.000110339
-25,gtable,package and imports loaded before,prototype,0.000729084
-25,tidyselect,package loaded before,prototype,0.0338545
-25,gtable,package loaded before,today,0.000401341
-25,gtable,imports loaded before,today,0.0178328
-25,tidyselect,nothing loaded before,today,0.00771746
-25,gtable,imports loaded before,prototype,0.0196922
-25,gtable,nothing loaded before,today,0.0195401
-25,gtable,package loaded before,prototype,0.000693083
-25,gtable,called once before,prototype,8.34465e-05
-25,gtable,nothing loaded before,prototype,0.133949
-25,tidyselect,nothing loaded before,prototype,0.205261
-25,gtable,package and imports loaded before,today,0.000510958
-26,gtable,imports loaded before,prototype,0.0202422
-26,tidyselect,imports loaded before,today,0.00902251
-26,tidyselect,nothing loaded before,prototype,0.13997
-26,tidyselect,package loaded before,today,0.00495278
-26,tidyselect,nothing loaded before,today,0.0079814
-26,tidyselect,imports loaded before,prototype,0.00717092
-26,tidyselect,package and imports loaded before,prototype,0.00291514
-26,gtable,nothing loaded before,prototype,0.149567
-26,gtable,imports loaded before,today,0.0190833
-26,gtable,package loaded before,prototype,0.000565767
-26,gtable,package loaded before,today,0.0005781
-26,tidyselect,package and imports loaded before,today,0.00329183
-26,gtable,package and imports loaded before,today,0.000392737
-26,gtable,called once before,today,0.000142706
-26,gtable,nothing loaded before,today,0.018084
-26,gtable,called once before,prototype,5.60284e-05
-26,tidyselect,called once before,prototype,0.000452757
-26,gtable,package and imports loaded before,prototype,0.000535011
-26,tidyselect,called once before,today,0.000502752
-26,tidyselect,package loaded before,prototype,0.0318596
-27,gtable,called once before,prototype,4.57764e-05
-27,gtable,called once before,today,0.000141422
-27,tidyselect,package loaded before,prototype,0.0330687
-27,tidyselect,nothing loaded before,today,0.0105381
-27,gtable,package loaded before,prototype,0.000584364
-27,tidyselect,called once before,today,0.00066688
-27,gtable,nothing loaded before,prototype,0.14879
-27,tidyselect,nothing loaded before,prototype,0.192052
-27,gtable,imports loaded before,today,0.0159792
-27,tidyselect,package and imports loaded before,prototype,0.00294399
-27,gtable,package and imports loaded before,today,0.000687193
-27,tidyselect,imports loaded before,today,0.0105786
-27,gtable,package and imports loaded before,prototype,0.000515699
-27,gtable,imports loaded before,prototype,0.0129926
-27,tidyselect,package loaded before,today,0.00433331
-27,tidyselect,imports loaded before,prototype,0.00638461
-27,gtable,nothing loaded before,today,0.0248846
-27,tidyselect,package and imports loaded before,today,0.00318222
-27,gtable,package loaded before,today,0.000472487
-27,tidyselect,called once before,prototype,0.000347137
-28,tidyselect,package loaded before,today,0.00453087
-28,gtable,package and imports loaded before,prototype,0.000590801
-28,gtable,package loaded before,prototype,0.000506163
-28,gtable,nothing loaded before,today,0.020612
-28,gtable,called once before,prototype,0.000144243
-28,tidyselect,nothing loaded before,prototype,0.15599
-28,tidyselect,nothing loaded before,today,0.00898248
-28,tidyselect,imports loaded before,prototype,0.00552821
-28,gtable,called once before,today,0.000107399
-28,tidyselect,called once before,today,0.000559864
-28,tidyselect,called once before,prototype,0.000359774
-28,gtable,nothing loaded before,prototype,0.214735
-28,tidyselect,imports loaded before,today,0.00797168
-28,gtable,imports loaded before,today,0.0179092
-28,gtable,package and imports loaded before,today,0.000689856
-28,gtable,imports loaded before,prototype,0.0203593
-28,gtable,package loaded before,today,0.000427732
-28,tidyselect,package and imports loaded before,prototype,0.00292706
-28,tidyselect,package and imports loaded before,today,0.00321622
-28,tidyselect,package loaded before,prototype,0.0324917
-29,tidyselect,nothing loaded before,today,0.012627
-29,gtable,called once before,today,0.000184742
-29,tidyselect,called once before,today,0.000569295
-29,tidyselect,imports loaded before,today,0.0124683
-29,gtable,nothing loaded before,prototype,0.143559
-29,tidyselect,package loaded before,prototype,0.0327456
-29,tidyselect,called once before,prototype,0.000638247
-29,gtable,package loaded before,prototype,0.000537157
-29,gtable,nothing loaded before,today,0.0179511
-29,gtable,imports loaded before,today,0.0210756
-29,tidyselect,imports loaded before,prototype,0.00930238
-29,tidyselect,package loaded before,today,0.00344354
-29,gtable,package loaded before,today,0.000485584
-29,tidyselect,package and imports loaded before,prototype,0.00272942
-29,tidyselect,nothing loaded before,prototype,0.15527
-29,gtable,package and imports loaded before,prototype,0.000490665
-29,tidyselect,package and imports loaded before,today,0.00319443
-29,gtable,imports loaded before,prototype,0.011606
-29,gtable,package and imports loaded before,today,0.000485308
-29,gtable,called once before,prototype,0.000103951
-30,gtable,package and imports loaded before,prototype,0.000436068
-30,gtable,package loaded before,today,0.000502764
-30,gtable,nothing loaded before,today,0.0150797
-30,tidyselect,nothing loaded before,prototype,0.161285
-30,tidyselect,called once before,today,0.000537502
-30,gtable,imports loaded before,today,0.0240739
-30,tidyselect,called once before,prototype,0.00064826
-30,gtable,imports loaded before,prototype,0.0164413
-30,gtable,package loaded before,prototype,0.00060463
-30,tidyselect,imports loaded before,today,0.00849813
-30,tidyselect,package and imports loaded before,prototype,0.00287461
-30,gtable,called once before,today,8.127e-05
-30,tidyselect,nothing loaded before,today,0.00877702
-30,tidyselect,package loaded before,prototype,0.0307987
-30,gtable,package and imports loaded before,today,0.000413967
-30,gtable,nothing loaded before,prototype,0.141384
-30,gtable,called once before,prototype,6.10352e-05
-30,tidyselect,package and imports loaded before,today,0.0031232
-30,tidyselect,imports loaded before,prototype,0.00532985
-30,tidyselect,package loaded before,today,0.00291445
+1,gtable,nothing loaded before,worker,0.117283
+1,gtable,imports loaded before,worker,0.0108581
+1,gtable,imports loaded before,today,0.0150617
+1,tidyselect,nothing loaded before,worker,0.127961
+1,gtable,package and imports loaded before,today,0.000413461
+1,gtable,package loaded before,today,0.000522047
+1,gtable,package and imports loaded before,worker,0.000469923
+1,tidyselect,imports loaded before,worker,0.00547218
+1,tidyselect,imports loaded before,today,0.00453193
+1,tidyselect,package loaded before,today,0.005105
+1,tidyselect,called once before,worker,0.000522375
+1,tidyselect,package and imports loaded before,worker,0.00274682
+1,gtable,called once before,worker,0.000126362
+1,tidyselect,called once before,today,0.000553182
+1,gtable,called once before,today,0.000100297
+1,tidyselect,package loaded before,worker,0.0267284
+1,tidyselect,package and imports loaded before,today,0.00322204
+1,gtable,nothing loaded before,today,0.012131
+1,tidyselect,nothing loaded before,today,0.00590125
+1,gtable,package loaded before,worker,0.000481367
+2,gtable,package loaded before,worker,0.000520468
+2,tidyselect,package and imports loaded before,today,0.00250309
+2,gtable,nothing loaded before,worker,0.154871
+2,gtable,package and imports loaded before,worker,0.000554085
+2,tidyselect,package and imports loaded before,worker,0.0027144
+2,tidyselect,called once before,worker,0.000488997
+2,tidyselect,nothing loaded before,today,0.00611259
+2,tidyselect,package loaded before,today,0.00268132
+2,gtable,package loaded before,today,0.000445237
+2,tidyselect,imports loaded before,today,0.00563042
+2,tidyselect,called once before,today,0.000426449
+2,tidyselect,nothing loaded before,worker,0.135866
+2,gtable,imports loaded before,worker,0.0112178
+2,gtable,called once before,worker,0.000103951
+2,gtable,imports loaded before,today,0.0129388
+2,gtable,package and imports loaded before,today,0.000456896
+2,gtable,nothing loaded before,today,0.0117405
+2,tidyselect,package loaded before,worker,0.0217848
+2,gtable,called once before,today,9.996e-05
+2,tidyselect,imports loaded before,worker,0.00533223
+3,gtable,package loaded before,today,0.000503604
+3,gtable,called once before,today,9.5494e-05
+3,gtable,nothing loaded before,worker,0.103029
+3,tidyselect,package loaded before,today,0.00318527
+3,tidyselect,nothing loaded before,worker,0.147152
+3,tidyselect,package loaded before,worker,0.0264158
+3,gtable,imports loaded before,worker,0.0129848
+3,gtable,nothing loaded before,today,0.0155522
+3,gtable,package loaded before,worker,0.000436306
+3,gtable,imports loaded before,today,0.0156021
+3,tidyselect,called once before,today,0.000473875
+3,gtable,package and imports loaded before,worker,0.000479937
+3,tidyselect,called once before,worker,0.000504494
+3,tidyselect,package and imports loaded before,worker,0.00279379
+3,tidyselect,package and imports loaded before,today,0.00291396
+3,tidyselect,imports loaded before,today,0.00488777
+3,tidyselect,imports loaded before,worker,0.00532317
+3,gtable,package and imports loaded before,today,0.000452227
+3,tidyselect,nothing loaded before,today,0.00610582
+3,gtable,called once before,worker,0.000108957
+4,tidyselect,package loaded before,worker,0.0265198
+4,tidyselect,called once before,today,0.000585832
+4,tidyselect,nothing loaded before,worker,0.119449
+4,gtable,package and imports loaded before,today,0.000475779
+4,tidyselect,imports loaded before,worker,0.00523019
+4,gtable,imports loaded before,today,0.0123604
+4,gtable,nothing loaded before,today,0.0150265
+4,gtable,called once before,worker,0.000103712
+4,gtable,nothing loaded before,worker,0.119222
+4,tidyselect,nothing loaded before,today,0.00524713
+4,gtable,called once before,today,9.84971e-05
+4,tidyselect,package loaded before,today,0.00306664
+4,gtable,package and imports loaded before,worker,0.000440598
+4,tidyselect,called once before,worker,0.000563383
+4,gtable,imports loaded before,worker,0.0130599
+4,tidyselect,imports loaded before,today,0.00533805
+4,tidyselect,package and imports loaded before,worker,0.00279117
+4,gtable,package loaded before,today,0.000532119
+4,tidyselect,package and imports loaded before,today,0.00265503
+4,gtable,package loaded before,worker,0.000495672
+5,gtable,called once before,worker,0.000112772
+5,tidyselect,nothing loaded before,today,0.00608749
+5,tidyselect,package and imports loaded before,today,0.00265516
+5,gtable,package and imports loaded before,today,0.00053853
+5,tidyselect,called once before,worker,0.000461817
+5,tidyselect,package loaded before,worker,0.0256329
+5,tidyselect,package and imports loaded before,worker,0.00282693
+5,tidyselect,nothing loaded before,worker,0.115597
+5,gtable,package loaded before,today,0.000424937
+5,gtable,nothing loaded before,worker,0.104304
+5,gtable,nothing loaded before,today,0.0141365
+5,gtable,imports loaded before,worker,0.0122082
+5,gtable,package loaded before,worker,0.000427008
+5,tidyselect,package loaded before,today,0.00239702
+5,tidyselect,imports loaded before,today,0.00603261
+5,gtable,called once before,today,0.000114026
+5,gtable,package and imports loaded before,worker,0.000555515
+5,tidyselect,called once before,today,0.000603236
+5,gtable,imports loaded before,today,0.0155826
+5,tidyselect,imports loaded before,worker,0.00506401
+6,gtable,package loaded before,worker,0.000477076
+6,gtable,called once before,worker,0.000122547
+6,tidyselect,nothing loaded before,today,0.0058958
+6,tidyselect,imports loaded before,worker,0.00534391
+6,gtable,package and imports loaded before,today,0.000489689
+6,tidyselect,called once before,today,0.000400441
+6,tidyselect,package loaded before,worker,0.0215843
+6,tidyselect,imports loaded before,today,0.00463107
+6,tidyselect,package and imports loaded before,today,0.00299231
+6,tidyselect,package and imports loaded before,worker,0.0026412
+6,gtable,package and imports loaded before,worker,0.000546694
+6,tidyselect,called once before,worker,0.000458002
+6,tidyselect,nothing loaded before,worker,0.137343
+6,gtable,nothing loaded before,today,0.0123249
+6,gtable,imports loaded before,worker,0.0130603
+6,gtable,nothing loaded before,worker,0.0957806
+6,gtable,package loaded before,today,0.000488906
+6,gtable,called once before,today,0.000106458
+6,tidyselect,package loaded before,today,0.00315829
+6,gtable,imports loaded before,today,0.014579
+7,tidyselect,package and imports loaded before,worker,0.0030098
+7,gtable,imports loaded before,today,0.0125796
+7,gtable,package loaded before,worker,0.000454903
+7,tidyselect,package loaded before,today,0.00316147
+7,tidyselect,package loaded before,worker,0.0259621
+7,gtable,called once before,worker,0.000159502
+7,gtable,package and imports loaded before,today,0.000494681
+7,gtable,imports loaded before,worker,0.0133438
+7,tidyselect,called once before,today,0.000511821
+7,gtable,package loaded before,today,0.000374996
+7,tidyselect,nothing loaded before,worker,0.136481
+7,gtable,package and imports loaded before,worker,0.000502586
+7,tidyselect,package and imports loaded before,today,0.00314048
+7,tidyselect,called once before,worker,0.000496149
+7,gtable,nothing loaded before,worker,0.109394
+7,tidyselect,nothing loaded before,today,0.00518304
+7,tidyselect,imports loaded before,today,0.00485695
+7,tidyselect,imports loaded before,worker,0.00530267
+7,gtable,called once before,today,0.000102682
+7,gtable,nothing loaded before,today,0.0155688
+8,gtable,called once before,worker,0.000104904
+8,tidyselect,package loaded before,worker,0.0218649
+8,gtable,imports loaded before,worker,0.0129757
+8,gtable,nothing loaded before,today,0.0149005
+8,gtable,imports loaded before,today,0.0135983
+8,tidyselect,called once before,today,0.00059963
+8,gtable,package and imports loaded before,today,0.000487867
+8,gtable,package and imports loaded before,worker,0.000484467
+8,tidyselect,called once before,worker,0.000570536
+8,tidyselect,nothing loaded before,today,0.00618116
+8,tidyselect,imports loaded before,worker,0.0050807
+8,tidyselect,imports loaded before,today,0.00587076
+8,gtable,nothing loaded before,worker,0.128431
+8,gtable,package loaded before,today,0.000441277
+8,tidyselect,nothing loaded before,worker,0.13314
+8,tidyselect,package loaded before,today,0.00295871
+8,gtable,called once before,today,0.00010144
+8,tidyselect,package and imports loaded before,worker,0.002846
+8,gtable,package loaded before,worker,0.000453472
+8,tidyselect,package and imports loaded before,today,0.00263759
+9,gtable,imports loaded before,today,0.0127154
+9,tidyselect,imports loaded before,today,0.00587301
+9,tidyselect,package loaded before,today,0.00256019
+9,tidyselect,imports loaded before,worker,0.00497437
+9,gtable,imports loaded before,worker,0.0130317
+9,gtable,package loaded before,today,0.000491234
+9,tidyselect,nothing loaded before,today,0.00611633
+9,tidyselect,package and imports loaded before,today,0.00306512
+9,tidyselect,called once before,today,0.000414595
+9,tidyselect,package loaded before,worker,0.0255435
+9,tidyselect,nothing loaded before,worker,0.133188
+9,gtable,nothing loaded before,worker,0.123994
+9,tidyselect,called once before,worker,0.000444412
+9,gtable,package and imports loaded before,worker,0.000516415
+9,tidyselect,package and imports loaded before,worker,0.00272846
+9,gtable,package and imports loaded before,today,0.00048095
+9,gtable,package loaded before,worker,0.000504971
+9,gtable,called once before,worker,0.000106812
+9,gtable,called once before,today,7.7469e-05
+9,gtable,nothing loaded before,today,0.0125096
+10,gtable,nothing loaded before,today,0.0140812
+10,tidyselect,called once before,today,0.000504579
+10,gtable,imports loaded before,worker,0.0102706
+10,tidyselect,package loaded before,today,0.00280642
+10,gtable,package and imports loaded before,today,0.000463317
+10,gtable,package loaded before,worker,0.000487804
+10,gtable,nothing loaded before,worker,0.123192
+10,gtable,package and imports loaded before,worker,0.000487804
+10,tidyselect,called once before,worker,0.00048995
+10,gtable,called once before,today,9.9068e-05
+10,tidyselect,package and imports loaded before,today,0.00271116
+10,gtable,imports loaded before,today,0.0181008
+10,tidyselect,imports loaded before,worker,0.00525761
+10,tidyselect,package loaded before,worker,0.0206017
+10,tidyselect,nothing loaded before,today,0.00605823
+10,tidyselect,package and imports loaded before,worker,0.00269341
+10,gtable,package loaded before,today,0.000464093
+10,tidyselect,nothing loaded before,worker,0.135747
+10,gtable,called once before,worker,0.000108957
+10,tidyselect,imports loaded before,today,0.00592518
+11,tidyselect,called once before,today,0.000430617
+11,gtable,package and imports loaded before,worker,0.000447512
+11,gtable,package loaded before,worker,0.000421047
+11,gtable,imports loaded before,worker,0.0108185
+11,gtable,called once before,today,9.53322e-05
+11,tidyselect,nothing loaded before,worker,0.106007
+11,gtable,called once before,worker,0.000105381
+11,tidyselect,imports loaded before,worker,0.00537515
+11,gtable,package and imports loaded before,today,0.000505806
+11,gtable,imports loaded before,today,0.0150783
+11,tidyselect,package loaded before,today,0.00439571
+11,tidyselect,nothing loaded before,today,0.00603268
+11,tidyselect,called once before,worker,0.00043726
+11,tidyselect,package loaded before,worker,0.0258884
+11,tidyselect,package and imports loaded before,today,0.00301701
+11,gtable,nothing loaded before,worker,0.0980387
+11,tidyselect,package and imports loaded before,worker,0.00272846
+11,gtable,package loaded before,today,0.000403107
+11,tidyselect,imports loaded before,today,0.00625521
+11,gtable,nothing loaded before,today,0.0148842
+12,gtable,imports loaded before,today,0.014772
+12,gtable,imports loaded before,worker,0.0125875
+12,tidyselect,package and imports loaded before,worker,0.00279021
+12,tidyselect,nothing loaded before,today,0.00576527
+12,tidyselect,package and imports loaded before,today,0.0031066
+12,gtable,package loaded before,today,0.000366553
+12,gtable,package and imports loaded before,worker,0.000565052
+12,tidyselect,nothing loaded before,worker,0.108649
+12,gtable,called once before,today,9.66651e-05
+12,tidyselect,imports loaded before,worker,0.00518608
+12,gtable,nothing loaded before,worker,0.122472
+12,tidyselect,package loaded before,today,0.00309911
+12,gtable,package loaded before,worker,0.000478745
+12,gtable,called once before,worker,0.000148058
+12,tidyselect,imports loaded before,today,0.00595575
+12,gtable,nothing loaded before,today,0.014596
+12,tidyselect,called once before,today,0.000541248
+12,tidyselect,package loaded before,worker,0.0222163
+12,gtable,package and imports loaded before,today,0.000475752
+12,tidyselect,called once before,worker,0.000751019
+13,gtable,package loaded before,today,0.000367617
+13,gtable,nothing loaded before,today,0.0155114
+13,tidyselect,imports loaded before,worker,0.00550604
+13,tidyselect,called once before,today,0.000621881
+13,gtable,nothing loaded before,worker,0.124716
+13,gtable,imports loaded before,today,0.0126561
+13,tidyselect,nothing loaded before,worker,0.115901
+13,gtable,called once before,worker,0.000169516
+13,tidyselect,package loaded before,today,0.00415228
+13,gtable,package and imports loaded before,today,0.000452056
+13,gtable,package loaded before,worker,0.000470161
+13,tidyselect,called once before,worker,0.000433207
+13,tidyselect,package loaded before,worker,0.0258269
+13,tidyselect,package and imports loaded before,worker,0.0026927
+13,gtable,called once before,today,0.000100327
+13,tidyselect,package and imports loaded before,today,0.00270387
+13,gtable,imports loaded before,worker,0.0131049
+13,tidyselect,imports loaded before,today,0.00575359
+13,gtable,package and imports loaded before,worker,0.000497818
+13,tidyselect,nothing loaded before,today,0.00653944
+14,gtable,nothing loaded before,today,0.0157503
+14,tidyselect,package loaded before,worker,0.0266671
+14,gtable,called once before,today,0.000100643
+14,tidyselect,called once before,today,0.000577843
+14,gtable,nothing loaded before,worker,0.119361
+14,tidyselect,nothing loaded before,worker,0.152009
+14,tidyselect,package and imports loaded before,today,0.00326135
+14,gtable,package loaded before,worker,0.000470877
+14,tidyselect,imports loaded before,worker,0.00568557
+14,gtable,package and imports loaded before,today,0.000500707
+14,gtable,imports loaded before,today,0.0156905
+14,gtable,called once before,worker,0.000121593
+14,tidyselect,package and imports loaded before,worker,0.0028007
+14,gtable,package and imports loaded before,worker,0.000593901
+14,gtable,package loaded before,today,0.000473462
+14,tidyselect,called once before,worker,0.000503063
+14,gtable,imports loaded before,worker,0.0201893
+14,tidyselect,imports loaded before,today,0.00643252
+14,tidyselect,package loaded before,today,0.00475634
+14,tidyselect,nothing loaded before,today,0.00645068
+15,gtable,called once before,worker,0.000104427
+15,tidyselect,called once before,worker,0.000516653
+15,gtable,nothing loaded before,today,0.0160379
+15,gtable,imports loaded before,worker,0.013185
+15,gtable,package and imports loaded before,worker,0.0006845
+15,tidyselect,package loaded before,worker,0.0283852
+15,gtable,called once before,today,0.000108254
+15,tidyselect,called once before,today,0.000565813
+15,tidyselect,nothing loaded before,today,0.00509008
+15,gtable,imports loaded before,today,0.0162805
+15,gtable,package loaded before,worker,0.00044632
+15,gtable,nothing loaded before,worker,0.123819
+15,tidyselect,imports loaded before,worker,0.00543499
+15,tidyselect,package loaded before,today,0.00321122
+15,tidyselect,imports loaded before,today,0.00621601
+15,tidyselect,package and imports loaded before,worker,0.00231719
+15,gtable,package loaded before,today,0.000453703
+15,tidyselect,package and imports loaded before,today,0.00359767
+15,tidyselect,nothing loaded before,worker,0.141088
+15,gtable,package and imports loaded before,today,0.000443434
+16,gtable,nothing loaded before,today,0.0167419
+16,tidyselect,package and imports loaded before,today,0.00276602
+16,gtable,package loaded before,today,0.00050585
+16,gtable,nothing loaded before,worker,0.203958
+16,tidyselect,package and imports loaded before,worker,0.00296521
+16,tidyselect,imports loaded before,today,0.00873057
+16,gtable,package loaded before,worker,0.000393629
+16,gtable,called once before,worker,0.000109911
+16,gtable,imports loaded before,worker,0.0131552
+16,tidyselect,called once before,worker,0.000514746
+16,tidyselect,package loaded before,today,0.00324737
+16,gtable,package and imports loaded before,today,0.00067667
+16,tidyselect,package loaded before,worker,0.0271676
+16,tidyselect,nothing loaded before,today,0.00510666
+16,tidyselect,nothing loaded before,worker,0.139645
+16,gtable,called once before,today,0.000108598
+16,tidyselect,called once before,today,0.000424538
+16,gtable,package and imports loaded before,worker,0.000544071
+16,tidyselect,imports loaded before,worker,0.00535154
+16,gtable,imports loaded before,today,0.0143238
+17,gtable,nothing loaded before,today,0.0152559
+17,tidyselect,package loaded before,worker,0.021863
+17,tidyselect,nothing loaded before,worker,0.138595
+17,tidyselect,package loaded before,today,0.0030659
+17,gtable,called once before,worker,9.10759e-05
+17,gtable,imports loaded before,today,0.0152068
+17,tidyselect,nothing loaded before,today,0.0063754
+17,gtable,imports loaded before,worker,0.0121014
+17,tidyselect,imports loaded before,today,0.00585969
+17,gtable,package and imports loaded before,today,0.000488522
+17,gtable,nothing loaded before,worker,0.122947
+17,gtable,called once before,today,0.000103925
+17,tidyselect,called once before,worker,0.000753641
+17,gtable,package loaded before,today,0.000376538
+17,tidyselect,package and imports loaded before,today,0.00342123
+17,gtable,package and imports loaded before,worker,0.000485659
+17,tidyselect,package and imports loaded before,worker,0.00279379
+17,gtable,package loaded before,worker,0.000462294
+17,tidyselect,imports loaded before,worker,0.00523901
+17,tidyselect,called once before,today,0.000697812
+18,gtable,package and imports loaded before,worker,0.000521421
+18,tidyselect,package and imports loaded before,worker,0.00235152
+18,gtable,package loaded before,today,0.000521024
+18,tidyselect,package and imports loaded before,today,0.00299987
+18,gtable,nothing loaded before,worker,0.128415
+18,tidyselect,nothing loaded before,worker,0.137091
+18,tidyselect,called once before,today,0.000411017
+18,gtable,imports loaded before,worker,0.0129402
+18,gtable,nothing loaded before,today,0.0120587
+18,tidyselect,imports loaded before,worker,0.00495291
+18,tidyselect,called once before,worker,0.000411987
+18,gtable,called once before,worker,0.000107527
+18,tidyselect,package loaded before,today,0.00248433
+18,gtable,package loaded before,worker,0.000467777
+18,gtable,called once before,today,9.8112e-05
+18,tidyselect,nothing loaded before,today,0.00636566
+18,gtable,package and imports loaded before,today,0.000446712
+18,gtable,imports loaded before,today,0.0127715
+18,tidyselect,imports loaded before,today,0.00564318
+18,tidyselect,package loaded before,worker,0.0216477
+19,gtable,package loaded before,worker,0.000489235
+19,gtable,called once before,worker,0.000151873
+19,tidyselect,nothing loaded before,today,0.00575033
+19,gtable,nothing loaded before,worker,0.123992
+19,gtable,package loaded before,today,0.000451145
+19,tidyselect,package loaded before,today,0.00307738
+19,gtable,imports loaded before,worker,0.0128632
+19,tidyselect,nothing loaded before,worker,0.114657
+19,tidyselect,called once before,worker,0.000495434
+19,gtable,package and imports loaded before,worker,0.000526667
+19,tidyselect,imports loaded before,today,0.00530373
+19,tidyselect,package loaded before,worker,0.0273297
+19,tidyselect,called once before,today,0.000555933
+19,tidyselect,imports loaded before,worker,0.00559616
+19,gtable,imports loaded before,today,0.0147575
+19,tidyselect,package and imports loaded before,worker,0.00285554
+19,gtable,package and imports loaded before,today,0.000500621
+19,gtable,called once before,today,0.000101222
+19,gtable,nothing loaded before,today,0.0151086
+19,tidyselect,package and imports loaded before,today,0.00312841
+20,tidyselect,called once before,today,0.000561987
+20,gtable,nothing loaded before,today,0.0123389
+20,tidyselect,imports loaded before,today,0.00616115
+20,tidyselect,package loaded before,today,0.0027394
+20,tidyselect,nothing loaded before,worker,0.134145
+20,tidyselect,called once before,worker,0.000483274
+20,gtable,package loaded before,worker,0.000442982
+20,gtable,package and imports loaded before,today,0.000508717
+20,tidyselect,package loaded before,worker,0.0221579
+20,tidyselect,nothing loaded before,today,0.00497542
+20,gtable,package loaded before,today,0.00051727
+20,tidyselect,package and imports loaded before,today,0.00326069
+20,tidyselect,imports loaded before,worker,0.00448012
+20,gtable,called once before,today,0.000105869
+20,gtable,nothing loaded before,worker,0.128139
+20,gtable,imports loaded before,today,0.0156295
+20,gtable,imports loaded before,worker,0.0129132
+20,gtable,called once before,worker,0.000104666
+20,gtable,package and imports loaded before,worker,0.000457287
+20,tidyselect,package and imports loaded before,worker,0.00256085
+21,gtable,package loaded before,worker,0.000446796
+21,gtable,imports loaded before,today,0.0156348
+21,gtable,package and imports loaded before,today,0.000498665
+21,tidyselect,package loaded before,today,0.00320001
+21,tidyselect,package loaded before,worker,0.0258861
+21,gtable,nothing loaded before,today,0.0120656
+21,gtable,called once before,today,9.79039e-05
+21,tidyselect,imports loaded before,worker,0.00514674
+21,tidyselect,imports loaded before,today,0.00584503
+21,tidyselect,nothing loaded before,today,0.006293
+21,gtable,package loaded before,today,0.000449941
+21,tidyselect,package and imports loaded before,worker,0.00276232
+21,gtable,imports loaded before,worker,0.0120914
+21,tidyselect,package and imports loaded before,today,0.00319791
+21,gtable,nothing loaded before,worker,0.123126
+21,tidyselect,called once before,today,0.000494725
+21,tidyselect,nothing loaded before,worker,0.138839
+21,tidyselect,called once before,worker,0.000436068
+21,gtable,called once before,worker,0.000103951
+21,gtable,package and imports loaded before,worker,0.000516176
+22,gtable,package and imports loaded before,today,0.00055443
+22,gtable,package and imports loaded before,worker,0.000465631
+22,tidyselect,package loaded before,today,0.00233741
+22,tidyselect,imports loaded before,worker,0.00490975
+22,tidyselect,called once before,worker,0.000518084
+22,tidyselect,package loaded before,worker,0.0216668
+22,gtable,called once before,worker,0.000109196
+22,gtable,package loaded before,worker,0.00041604
+22,gtable,imports loaded before,worker,0.0130553
+22,tidyselect,package and imports loaded before,worker,0.00283575
+22,tidyselect,nothing loaded before,today,0.00572993
+22,tidyselect,package and imports loaded before,today,0.0032715
+22,gtable,nothing loaded before,today,0.014775
+22,tidyselect,nothing loaded before,worker,0.133461
+22,tidyselect,called once before,today,0.000419191
+22,gtable,called once before,today,0.000128169
+22,gtable,imports loaded before,today,0.0116825
+22,gtable,nothing loaded before,worker,0.12147
+22,gtable,package loaded before,today,0.00049411
+22,tidyselect,imports loaded before,today,0.00590592
+23,gtable,imports loaded before,today,0.0140214
+23,tidyselect,package loaded before,today,0.00293155
+23,gtable,nothing loaded before,today,0.0137579
+23,tidyselect,package and imports loaded before,worker,0.00267744
+23,tidyselect,package loaded before,worker,0.0223556
+23,tidyselect,imports loaded before,worker,0.00521255
+23,gtable,package and imports loaded before,today,0.00042738
+23,gtable,called once before,today,9.6907e-05
+23,tidyselect,imports loaded before,today,0.00568281
+23,gtable,nothing loaded before,worker,0.126007
+23,tidyselect,package and imports loaded before,today,0.00307041
+23,tidyselect,called once before,worker,0.000508547
+23,tidyselect,nothing loaded before,today,0.0062041
+23,gtable,package loaded before,today,0.000444941
+23,gtable,called once before,worker,0.000178576
+23,gtable,package loaded before,worker,0.00044632
+23,tidyselect,called once before,today,0.000570554
+23,gtable,package and imports loaded before,worker,0.000504732
+23,gtable,imports loaded before,worker,0.0112832
+23,tidyselect,nothing loaded before,worker,0.140511
+24,tidyselect,imports loaded before,worker,0.00578237
+24,gtable,imports loaded before,worker,0.0114601
+24,tidyselect,imports loaded before,today,0.00639128
+24,tidyselect,nothing loaded before,worker,0.111726
+24,tidyselect,package loaded before,worker,0.0269399
+24,gtable,nothing loaded before,worker,0.104294
+24,tidyselect,nothing loaded before,today,0.012237
+24,tidyselect,called once before,today,0.000471823
+24,tidyselect,package and imports loaded before,today,0.00266617
+24,gtable,package loaded before,today,0.00047126
+24,tidyselect,package and imports loaded before,worker,0.00283861
+24,gtable,imports loaded before,today,0.0164186
+24,gtable,package and imports loaded before,worker,0.000493526
+24,tidyselect,called once before,worker,0.000504494
+24,gtable,called once before,today,0.000105179
+24,tidyselect,package loaded before,today,0.0032692
+24,gtable,package loaded before,worker,0.000513792
+24,gtable,nothing loaded before,today,0.0152502
+24,gtable,package and imports loaded before,today,0.000500671
+24,gtable,called once before,worker,0.000128269
+25,tidyselect,package and imports loaded before,worker,0.00280499
+25,tidyselect,called once before,today,0.000516701
+25,tidyselect,called once before,worker,0.000877142
+25,tidyselect,package and imports loaded before,today,0.00329183
+25,tidyselect,imports loaded before,worker,0.00443959
+25,tidyselect,imports loaded before,today,0.00598477
+25,tidyselect,package loaded before,today,0.00316534
+25,gtable,called once before,today,0.000115565
+25,gtable,package and imports loaded before,worker,0.000579119
+25,tidyselect,package loaded before,worker,0.0270512
+25,gtable,package loaded before,today,0.000346899
+25,gtable,imports loaded before,today,0.0136643
+25,tidyselect,nothing loaded before,today,0.00561603
+25,gtable,imports loaded before,worker,0.013047
+25,gtable,nothing loaded before,today,0.0131735
+25,gtable,package loaded before,worker,0.000463009
+25,gtable,called once before,worker,0.000106573
+25,gtable,nothing loaded before,worker,0.128956
+25,tidyselect,nothing loaded before,worker,0.139801
+25,gtable,package and imports loaded before,today,0.000400474
+26,gtable,imports loaded before,worker,0.0111694
+26,tidyselect,imports loaded before,today,0.00632034
+26,tidyselect,nothing loaded before,worker,0.180574
+26,tidyselect,package loaded before,today,0.00317638
+26,tidyselect,nothing loaded before,today,0.00523991
+26,tidyselect,imports loaded before,worker,0.00551295
+26,tidyselect,package and imports loaded before,worker,0.00270677
+26,gtable,nothing loaded before,worker,0.125773
+26,gtable,imports loaded before,today,0.0156061
+26,gtable,package loaded before,worker,0.000515461
+26,gtable,package loaded before,today,0.00049224
+26,tidyselect,package and imports loaded before,today,0.0032251
+26,gtable,package and imports loaded before,today,0.000439415
+26,gtable,called once before,today,0.000108237
+26,gtable,nothing loaded before,today,0.0158301
+26,gtable,called once before,worker,0.000151396
+26,tidyselect,called once before,worker,0.000412941
+26,gtable,package and imports loaded before,worker,0.000495911
+26,tidyselect,called once before,today,0.00045676
+26,tidyselect,package loaded before,worker,0.0262766
+27,gtable,called once before,worker,0.000102043
+27,gtable,called once before,today,0.00015835
+27,tidyselect,package loaded before,worker,0.0231292
+27,tidyselect,nothing loaded before,today,0.00603247
+27,gtable,package loaded before,worker,0.000507116
+27,tidyselect,called once before,today,0.00056019
+27,gtable,nothing loaded before,worker,0.106751
+27,tidyselect,nothing loaded before,worker,0.113871
+27,gtable,imports loaded before,today,0.0159725
+27,tidyselect,package and imports loaded before,worker,0.00296617
+27,gtable,package and imports loaded before,today,0.000700457
+27,tidyselect,imports loaded before,today,0.00615751
+27,gtable,package and imports loaded before,worker,0.000488043
+27,gtable,imports loaded before,worker,0.0115757
+27,tidyselect,package loaded before,today,0.00323246
+27,tidyselect,imports loaded before,worker,0.00530434
+27,gtable,nothing loaded before,today,0.0161507
+27,tidyselect,package and imports loaded before,today,0.00327142
+27,gtable,package loaded before,today,0.000516016
+27,tidyselect,called once before,worker,0.000459671
+28,tidyselect,package loaded before,today,0.00315867
+28,gtable,package and imports loaded before,worker,0.000809193
+28,gtable,package loaded before,worker,0.000441313
+28,gtable,nothing loaded before,today,0.0159144
+28,gtable,called once before,worker,0.000116587
+28,tidyselect,nothing loaded before,worker,0.122482
+28,tidyselect,nothing loaded before,today,0.00591961
+28,tidyselect,imports loaded before,worker,0.00553703
+28,gtable,called once before,today,0.000102962
+28,tidyselect,called once before,today,0.000420527
+28,tidyselect,called once before,worker,0.000490189
+28,gtable,nothing loaded before,worker,0.124901
+28,tidyselect,imports loaded before,today,0.00506575
+28,gtable,imports loaded before,today,0.0127021
+28,gtable,package and imports loaded before,today,0.000531047
+28,gtable,imports loaded before,worker,0.0136781
+28,gtable,package loaded before,today,0.000484633
+28,tidyselect,package and imports loaded before,worker,0.00286269
+28,tidyselect,package and imports loaded before,today,0.00276001
+28,tidyselect,package loaded before,worker,0.0227215
+29,tidyselect,nothing loaded before,today,0.00511007
+29,gtable,called once before,today,9.56251e-05
+29,tidyselect,called once before,today,0.00037524
+29,tidyselect,imports loaded before,today,0.00618412
+29,gtable,nothing loaded before,worker,0.102785
+29,tidyselect,package loaded before,worker,0.0225024
+29,tidyselect,called once before,worker,0.000674248
+29,gtable,package loaded before,worker,0.000486374
+29,gtable,nothing loaded before,today,0.0157395
+29,gtable,imports loaded before,today,0.0131017
+29,tidyselect,imports loaded before,worker,0.00639582
+29,tidyselect,package loaded before,today,0.00433878
+29,gtable,package loaded before,today,0.000600475
+29,tidyselect,package and imports loaded before,worker,0.00276399
+29,tidyselect,nothing loaded before,worker,0.12142
+29,gtable,package and imports loaded before,worker,0.000530481
+29,tidyselect,package and imports loaded before,today,0.002763
+29,gtable,imports loaded before,worker,0.011446
+29,gtable,package and imports loaded before,today,0.000472594
+29,gtable,called once before,worker,0.000113487
+30,gtable,package and imports loaded before,worker,0.000501394
+30,gtable,package loaded before,today,0.000383351
+30,gtable,nothing loaded before,today,0.0156121
+30,tidyselect,nothing loaded before,worker,0.139046
+30,tidyselect,called once before,today,0.000510638
+30,gtable,imports loaded before,today,0.016264
+30,tidyselect,called once before,worker,0.000457764
+30,gtable,imports loaded before,worker,0.0146198
+30,gtable,package loaded before,worker,0.000542879
+30,tidyselect,imports loaded before,today,0.00786041
+30,tidyselect,package and imports loaded before,worker,0.00277543
+30,gtable,called once before,today,9.4329e-05
+30,tidyselect,nothing loaded before,today,0.00489591
+30,tidyselect,package loaded before,worker,0.0274296
+30,gtable,package and imports loaded before,today,0.000395291
+30,gtable,nothing loaded before,worker,0.13649
+30,gtable,called once before,worker,0.000105143
+30,tidyselect,package and imports loaded before,today,0.00309365
+30,tidyselect,imports loaded before,worker,0.00520897
+30,tidyselect,package loaded before,today,0.00300186

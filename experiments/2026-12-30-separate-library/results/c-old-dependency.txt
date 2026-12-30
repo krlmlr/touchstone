@@ -51,4 +51,9 @@
     exit status: 0
     | Status | Name | Current | Incoming | Interval |
     | :----- | :--: | :------ | :------: | :------: |
-    | :exclamation::snail: | `pillar` | 4.46ms | 56.1ms | [+1149.71%, +1168.15%] |
+    | :exclamation::snail: | `pillar` | 4.1ms | 55.1ms | [+1236.89%, +1251.36%] |
+
+## Which repositories do the branches need? Contents of the library of a branch, shared library with the snapshot
+
+- `repos` snapshot, exit status 0: pillar 1.8.1
+- `repos` current, exit status 0: cli 3.6.6, fansi 1.0.7, glue 1.8.1, lifecycle 1.0.5, pillar 1.8.1, rlang 1.3.0, utf8 1.2.6, vctrs 0.7.4

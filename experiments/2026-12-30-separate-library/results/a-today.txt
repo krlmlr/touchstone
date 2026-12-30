@@ -42,7 +42,7 @@
     exit status: 0
     | Status | Name | Current | Incoming | Interval |
     | :----- | :--: | :------ | :------: | :------: |
-    | :exclamation::snail: | `gtable` | 477µs | 50.9ms | [+10568.67%, +10595.04%] |
+    | :exclamation::snail: | `gtable` | 451µs | 50.9ms | [+11155.6%, +11198.1%] |
 
 ## Every package of the dependency tree, global installation removed
 

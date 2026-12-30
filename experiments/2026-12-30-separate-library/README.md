@@ -19,25 +19,30 @@ Nothing in `R/` changes: [`prototype/`](prototype) replaces functions of the ins
   It needs no second library: the library of the branch is first on the path, so another installation of the package does no harm.
 - A second library is needed only for the case of the issue, dependencies older than touchstone accepts.
 - `Sys.time()` can replace `bench::mark()`, `proc.time()` cannot.
+- The worker should call `gc()` before the clock starts, so that the benchmark does not pay for what loading packages left behind.
 - One change needs a decision.
   Today touchstone happens to have loaded cli, rlang, vctrs and others before the clock starts.
-  Without them, a first call to a function of tidyselect takes 162 ms instead of 9 ms.
-  If the worker loads the imports of the benchmarked package first, it takes 6 ms.
+  Without them, a first call to a function of tidyselect takes 135 ms instead of 6 ms.
+  If the worker loads the imports of the benchmarked package first, it takes 5 ms.
 
 ## The design that was tested
 
 - **Worker**, [`prototype/worker.R`](prototype/worker.R).
   The runner writes the job with `saveRDS()` and starts `Rscript --vanilla worker.R job.rds result.rds`.
   `R_LIBS` holds the library of the branch, then the shared library.
-  `R_LIBS_USER` and `R_LIBS_SITE` are `NULL`, which R documents as an empty list.
-  The worker evaluates `expr_before_benchmark` and times the expression once.
+  `R_LIBS_USER` and `R_LIBS_SITE` are `NULL`, which means an empty list from R 4.2 on.
+  In older versions it should name a directory that does not exist, which `.libPaths()` drops; this was not tested.
+  Packages in `.Library`, the library of R itself, stay visible to the worker.
+  The worker evaluates `expr_before_benchmark`, calls `gc()`, warms up the clock, and times the expression once.
   It writes the time and the loaded namespaces with version and path, or the error.
   The runner writes the record as before.
 - **Preloading**.
   Before that, the worker loads the packages in `Depends` and `Imports` of the benchmarked package, but not the package itself.
 - **Check**.
   The worker fails if the benchmarked package was loaded from elsewhere than the library of the branch.
+  It says nothing if the benchmark never loaded the package.
   This replaces `assert_no_global_installation()` and the step "Remove global installation" of the action.
+  That step must go together with the introduction of the worker, since touchstone does not load without cli or pillar, see A.
 - **Pinned assets**, [`prototype/stub/`](prototype/stub).
   A package without dependencies, also called touchstone, that has only `path_pinned_asset()`.
   The runner installs it once per session into a temporary library, behind the library of the branch.
@@ -46,6 +51,10 @@ Nothing in `R/` changes: [`prototype/`](prototype) replaces functions of the ins
 - **Runner**.
   With separate libraries, its path is touchstone's library, then the head branch, then the shared library.
   It cannot see its own library only, because scripts may call the benchmarked package outside of `benchmark_run()`.
+  `branch_install()` warns if such calls would get another version than that of a branch.
+
+`callr::r()` with a function that uses base R only would also work, and is a smaller change.
+`Rscript` leaves less in the measured process: with callr 3.8.0, the otel package is loaded and `tools:callr` is attached, see B.
 
 ## A. What cannot be benchmarked today
 
@@ -70,7 +79,8 @@ Real installations from source were tried for pillar, cli, gtable and remotes.
 
 - Today, 18 namespaces beyond base R are loaded in the measured process before the benchmark loads any.
   With the prototype it is one, the stub, plus the imports of the benchmarked package.
-- An iteration with an empty benchmark takes 0.52 s today and 0.18 s with the prototype (medians of 20).
+- An iteration with an empty benchmark takes 0.50 s today and 0.20 s with the prototype (medians of 20).
+- `callr::r()` with an empty function takes 0.16 s, and loads otel.
 
 ## C. A dependency older than touchstone accepts
 
@@ -86,6 +96,8 @@ touchstone needs cli 3.6.1.
 - With the prototype it works.
   The runner had cli 3.6.6, rlang 1.3.0, vctrs 0.7.4 and pillar 1.11.1 loaded.
   The worker had cli 3.6.0, rlang 1.0.6, vctrs 0.5.2 and pillar 1.8.1.
+- The branches must be installed with the repositories of the snapshot.
+  With current ones, `install_deps(upgrade = "always")` puts all seven dependencies into the library of the branch, in front of the snapshot.
 
 ## D. The prototype on pillar and cli
 
@@ -106,18 +118,28 @@ The branch `slow` sleeps for 50 ms in one function.
 [`e-clock.R`](e-clock.R), [results](results/e-clock.txt), [data](results/e-clock.csv).
 Each figure is the median of 30 fresh processes, in random order, "today" against `Sys.time()` in the worker.
 
-- 1 ms and 50 ms, `sort()`: 1.25 and 1.15 ms, 41.9 and 42.0 ms.
-  The 95% bootstrap intervals of the differences include zero, and are 0.2 ms and 7 ms wide.
-  The standard deviations are similar.
-- Microseconds, `sum()`: 10.0 and 10.8 µs.
-  The offset is not stable: two earlier complete runs had -1.6 and +2.6 µs.
-  It applies to both branches alike, but a single evaluation in this range is not a useful benchmark with either clock.
-- Allocating, `lapply()` over 1e5 elements: 179 and 66 ms.
-  With touchstone loaded, `Sys.time()` also gives 175 ms, so this is not the clock.
-  The likely reason is the garbage collector, which has more objects to visit.
-  Where a full collection falls differs between setups: an earlier run had 119 and 63 ms.
-- The smallest step seen was 1.7 µs for `Sys.time()`, 0.5 µs for `bench::hires_time()`, and 1 ms for `proc.time()`.
+- 50 ms, `sort()`: 40.8 and 40.9 ms.
+  The 95% bootstrap interval of the difference is -1.6% to 2.7%.
+- 1 ms, `sort()`: 1.18 and 1.24 ms.
+  The worker is slower by 1% to 9%, probably because `gc()` has displaced the data from the processor cache.
+- Microseconds, `sum()`: 8.4 and 8.3 µs, with an interval of -7% to 7%.
+- Smaller differences than these are not excluded.
+  They apply to both branches alike.
+- The smallest step seen was 1.4 µs for `Sys.time()`, 0.2 µs for `bench::hires_time()`, and 1 ms for `proc.time()`.
   This rules out `proc.time()` and `system.time()`, which gave 0 for `sum()`.
+
+### Garbage
+
+The same script times `lapply()` over 1e5 elements, which allocates enough to trigger the garbage collector.
+Medians in milliseconds, with nothing loaded before, with the imports of dplyr, and with touchstone:
+
+- today: 106, 108 and 106;
+- worker without `gc()` before the clock: 61, 136 and 154;
+- worker: 56, 56 and 60.
+
+Loading packages leaves garbage, and the benchmark pays for collecting it.
+So the smaller number of packages is no gain by itself, since the worker preloads the imports.
+`gc()` before the clock makes the figure nearly independent of what was loaded.
 
 ### Preloaded packages
 
@@ -125,32 +147,32 @@ Each figure is the median of 30 fresh processes, in random order, "today" agains
 Medians of 30 fresh processes in milliseconds, today and with the worker, for two packages that touchstone does not load itself.
 
 - `tidyselect::eval_select()`
-  - nothing loaded before: 9.2 today, 162 with the worker
-  - imports loaded before: 9.3 and 5.7
-  - `library(tidyselect)` before: 3.4 and 33
-  - package and imports loaded before: 3.2 and 2.9
-  - called once before: 0.59 and 0.41
+  - nothing loaded before: 6.0 today, 135 with the worker
+  - imports loaded before: 5.9 and 5.3
+  - `library(tidyselect)` before: 3.2 and 26
+  - package and imports loaded before: 3.1 and 2.8
+  - called once before: 0.51 and 0.50
 - `gtable::gtable()`
-  - nothing loaded before: 20 and 150
-  - imports loaded before: 18 and 15
-  - `library(gtable)` before: 0.47 and 0.53
-  - package and imports loaded before: 0.52 and 0.55
-  - called once before: 0.13 and 0.06
+  - nothing loaded before: 15 and 123
+  - imports loaded before: 15 and 13
+  - `library(gtable)` before: 0.47 and 0.47
+  - package and imports loaded before: 0.48 and 0.50
+  - called once before: 0.10 and 0.11
 
 What follows:
 
 - The default of the template, `yourpkg::f()` without `library()`, is the case "nothing loaded before".
-  Its standard deviation goes from 2 to 4 ms up to 22 to 31 ms, which would hide most changes in `f()` itself.
+  Its standard deviation goes from 1.3 and 1.5 ms to 15 and 20 ms, which would hide most changes in `f()` itself.
 - `library(tidyselect)` in `expr_before_benchmark` is not enough.
   tidyselect loads some of its imports only when a function needs them.
 - So the worker should load the imports by default, as the prototype does.
   An option turns it off for benchmarks of the load time.
-  The figures are then in the range of today's, 23 to 38% lower in these two cases.
+  The figures are then in the range of today's, 11 to 14% lower in these two cases.
   The load time of the package itself is still included, as it is today.
 - The price: if a branch adds an expensive import, its load time is not seen.
   Today this is seen for packages that touchstone does not import, and hidden for those that it does.
-- Independent of this change, `library(yourpkg)` in the template or one call of the function before
-  takes the load time out of the figure.
+- Independent of this change, `library(yourpkg)` in the template takes the load time out of the figure.
+  One call of the function before does so too.
 
 ## F. Compatibility
 
@@ -172,9 +194,13 @@ Breaks:
 - Expressions can no longer use other functions of touchstone than `path_pinned_asset()`.
   Its internal variables such as `branch` and `block` are gone too.
 - `.Rprofile` in the root of the package is no longer read in the measured process.
-- With separate libraries, a script that calls the benchmarked package outside of `benchmark_run()` gets the head branch as before,
-  unless touchstone itself has loaded the package.
-  For pillar it silently gets the version in touchstone's library.
+- A script may call the benchmarked package outside of `benchmark_run()`.
+  It gets the head branch as before, unless the runner has loaded the package already.
+  With one library, this concerns the packages that touchstone loads, such as pillar: the script gets the global installation.
+  They cannot be benchmarked at all today, so no existing script changes.
+  With separate libraries, it concerns every package in touchstone's library, such as gtable, which works today.
+  The prototype warns at the end of `branch_install()`, with the path that is used.
+  An error would be too strict, since most scripts do not make such calls and the benchmarks are not affected.
 
 Improves:
 
@@ -205,6 +231,8 @@ All four work today.
 - `pak::pkg_install(lib = )` ignores the other libraries on the path and installs all dependencies into `lib`.
   It takes the repositories from `options(repos = )`.
   So the action can fill two libraries from two repository settings.
+- The current repositories must apply only to touchstone's own library.
+  The configured ones apply to the shared library and to the step that runs the benchmarks, because that installs the branches, see C.
 - `pak::lockfile_create(lib = NULL)` is a trap.
   It considers the first library on the path, and a dependency found there was missing in the target after `lockfile_install(lib = )`.
 

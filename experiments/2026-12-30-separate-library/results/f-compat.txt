@@ -318,4 +318,25 @@
 ## The script calls the benchmarked package outside of benchmark_run(), separate libraries
 
 - toy, not a dependency of touchstone, head branch is feature/x: toy of branch feature
-- pillar, a dependency of touchstone: <work>/lib/touchstone/pillar
+- pillar, which touchstone loads: <work>/lib/touchstone/pillar
+    Warning message:
+    Outside of `benchmark_run()`, this script uses pillar from
+    '<work>/lib/touchstone/pillar',
+    not from a branch.
+    ℹ Benchmarks are not affected. Move code that needs the branch to `expr_before_benchmark`.
+- gtable, which touchstone has in its library: <work>/lib/touchstone/gtable
+    Warning message:
+    Outside of `benchmark_run()`, this script uses gtable from
+    '<work>/lib/touchstone/gtable',
+    not from a branch.
+    ℹ Benchmarks are not affected. Move code that needs the branch to `expr_before_benchmark`.
+
+## The same with one library, head branch is slow
+
+- pillar, global installation present, first step only: <work>/lib/ci-with-pillar/pillar
+    Warning message:
+    Outside of `benchmark_run()`, this script uses pillar from
+    '<work>/lib/ci-with-pillar/pillar',
+    not from a branch.
+    ℹ Benchmarks are not affected. Move code that needs the branch to `expr_before_benchmark`.
+- gtable, global installation present, first step only: <work>/repo/gtable/touchstone/lib/slow/gtable

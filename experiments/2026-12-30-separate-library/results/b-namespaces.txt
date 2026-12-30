@@ -4,10 +4,16 @@
 Namespaces beyond base R in the measured process: 18
 askpass, bench, cli, credentials, gert, glue, lifecycle, magrittr, openssl, otel, pillar, pkgconfig, rlang, sys,
 tibble, touchstone, vctrs, withr
-Seconds for an iteration with an empty benchmark, median (range) of 20: 0.52 (0.47 to 0.54)
+Seconds for an iteration with an empty benchmark, median (range) of 20: 0.50 (0.45 to 0.62)
 
 ## prototype
 
 Namespaces beyond base R in the measured process: 1
 touchstone
-Seconds for an iteration with an empty benchmark, median (range) of 20: 0.18 (0.15 to 0.22)
+Seconds for an iteration with an empty benchmark, median (range) of 20: 0.20 (0.17 to 0.22)
+
+## callr::r() with a function that uses base R only
+
+namespaces: otel
+attached: tools:callr
+seconds: 0.16
