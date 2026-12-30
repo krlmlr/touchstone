@@ -13,13 +13,14 @@ export TOUCHSTONE_EXP_WORK="$(cd "$TOUCHSTONE_EXP_WORK" && pwd -P)"
 
 # Empty files, not /dev/null: a program that rewrites its configuration would replace the device.
 empty="$TOUCHSTONE_EXP_WORK/empty"
-mkdir -p "$empty" "$TOUCHSTONE_EXP_WORK/home"
+mkdir -p "$empty" "$TOUCHSTONE_EXP_WORK/home" "$TOUCHSTONE_EXP_WORK/tmp"
 : > "$empty/Rprofile"; : > "$empty/Renviron"; : > "$empty/gitconfig"
 
 # No library and no configuration of the machine takes part, only the library that comes with R.
 unset R_LIBS GITHUB_ACTIONS GITHUB_BASE_REF GITHUB_HEAD_REF
 export R_LIBS_USER=NULL R_LIBS_SITE=NULL R_PROFILE_USER="$empty/Rprofile" R_ENVIRON_USER="$empty/Renviron"
-export HOME="$TOUCHSTONE_EXP_WORK/home" GIT_CONFIG_GLOBAL="$empty/gitconfig" NO_COLOR=1 LC_ALL=C.UTF-8 TESTTHAT_PARALLEL=false _R_CHECK_FORCE_SUGGESTS_=false
+export HOME="$TOUCHSTONE_EXP_WORK/home" TMPDIR="$TOUCHSTONE_EXP_WORK/tmp" GIT_CONFIG_GLOBAL="$empty/gitconfig"
+export NO_COLOR=1 LC_ALL=C.UTF-8 TESTTHAT_PARALLEL=false _R_CHECK_FORCE_SUGGESTS_=false
 
 scripts=("$@")
 if [ ${#scripts[@]} -eq 0 ]; then
