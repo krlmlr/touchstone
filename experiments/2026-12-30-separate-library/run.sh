@@ -8,7 +8,7 @@ if [ -z "${TOUCHSTONE_EXP_WORK:-}" ]; then
   TOUCHSTONE_EXP_WORK="$(mktemp -d)"
   trap 'rm -rf "$TOUCHSTONE_EXP_WORK"' EXIT
 fi
-mkdir -p "$TOUCHSTONE_EXP_WORK"
+mkdir -p "$TOUCHSTONE_EXP_WORK" "$EXP_DIR/results"
 export TOUCHSTONE_EXP_WORK="$(cd "$TOUCHSTONE_EXP_WORK" && pwd -P)"
 
 # Empty files, not /dev/null: a program that rewrites its configuration would replace the device.
