@@ -1,0 +1,25 @@
+
+## Milliseconds for one evaluation in a fresh process, 30 processes per cell
+
+- `tidyselect::eval_select(quote(a), c(a = 1))`, imports cli, glue, lifecycle, rlang, vctrs, withr
+  - nothing loaded before, today: median 9.16, mean 9.85, sd 1.94
+  - nothing loaded before, prototype: median 162.29, mean 165.63, sd 22.15
+  - imports loaded before, today: median 9.26, mean 10.22, sd 2.00
+  - imports loaded before, prototype: median 5.74, mean 6.25, sd 1.29
+  - package loaded before, today: median 3.36, mean 3.72, sd 0.92
+  - package loaded before, prototype: median 33.02, mean 34.41, sd 4.51
+  - package and imports loaded before, today: median 3.23, mean 3.54, sd 0.67
+  - package and imports loaded before, prototype: median 2.92, mean 2.96, sd 0.47
+  - called once before, today: median 0.59, mean 0.61, sd 0.10
+  - called once before, prototype: median 0.41, mean 0.47, sd 0.15
+- `gtable::gtable()`, imports cli, glue, lifecycle, rlang
+  - nothing loaded before, today: median 19.57, mean 20.77, sd 3.85
+  - nothing loaded before, prototype: median 149.98, mean 158.23, sd 30.94
+  - imports loaded before, today: median 18.41, mean 19.40, sd 3.27
+  - imports loaded before, prototype: median 15.13, mean 16.29, sd 3.24
+  - package loaded before, today: median 0.47, mean 0.52, sd 0.12
+  - package loaded before, prototype: median 0.53, mean 0.54, sd 0.07
+  - package and imports loaded before, today: median 0.52, mean 0.55, sd 0.10
+  - package and imports loaded before, prototype: median 0.55, mean 0.56, sd 0.10
+  - called once before, today: median 0.13, mean 0.14, sd 0.05
+  - called once before, prototype: median 0.06, mean 0.07, sd 0.02

@@ -1,0 +1,601 @@
+rep,expr,design,elapsed
+1,allocating,Sys.time(),0.067425
+1,1 ms,Sys.time(), touchstone loaded,0.00115466
+1,allocating,today,0.164172
+1,50 ms,Sys.time(),0.0529835
+1,allocating,bench alone,0.239434
+1,1 ms,bench alone,0.00174896
+1,1 ms,proc.time(),0.001
+1,fast,Sys.time(), touchstone loaded,1.14441e-05
+1,50 ms,today,0.0430604
+1,fast,bench alone,8.14302e-06
+1,50 ms,proc.time(),0.035
+1,fast,proc.time(),0
+1,allocating,proc.time(),0.067
+1,fast,Sys.time(),1.14441e-05
+1,1 ms,Sys.time(),0.00115347
+1,50 ms,Sys.time(), touchstone loaded,0.0410304
+1,50 ms,bench alone,0.0417761
+1,1 ms,today,0.00126003
+1,fast,today,1.0596e-05
+1,allocating,Sys.time(), touchstone loaded,0.171349
+2,allocating,Sys.time(), touchstone loaded,0.218906
+2,50 ms,bench alone,0.0439246
+2,allocating,Sys.time(),0.0975223
+2,1 ms,proc.time(),0.001
+2,fast,proc.time(),0
+2,50 ms,proc.time(),0.045
+2,fast,today,9.95293e-06
+2,fast,bench alone,8.00402e-06
+2,1 ms,bench alone,0.00116275
+2,50 ms,today,0.0408287
+2,fast,Sys.time(),1.0252e-05
+2,50 ms,Sys.time(),0.0429232
+2,1 ms,Sys.time(), touchstone loaded,0.00124955
+2,allocating,proc.time(),0.087
+2,allocating,today,0.212094
+2,allocating,bench alone,0.160476
+2,1 ms,today,0.00148597
+2,50 ms,Sys.time(), touchstone loaded,0.0362704
+2,1 ms,Sys.time(),0.00116706
+2,fast,Sys.time(), touchstone loaded,5.96046e-06
+3,1 ms,bench alone,0.0011636
+3,1 ms,Sys.time(),0.00104713
+3,allocating,Sys.time(),0.0677001
+3,fast,bench alone,8.07899e-06
+3,50 ms,Sys.time(),0.0419707
+3,50 ms,Sys.time(), touchstone loaded,0.0409195
+3,1 ms,Sys.time(), touchstone loaded,0.00119233
+3,1 ms,today,0.00126271
+3,allocating,Sys.time(), touchstone loaded,0.175467
+3,allocating,today,0.169816
+3,fast,Sys.time(),1.0252e-05
+3,1 ms,proc.time(),0.001
+3,50 ms,proc.time(),0.042
+3,fast,proc.time(),0
+3,50 ms,bench alone,0.0414244
+3,50 ms,today,0.0480709
+3,fast,Sys.time(), touchstone loaded,6.4373e-06
+3,allocating,bench alone,0.170848
+3,fast,today,9.67598e-06
+3,allocating,proc.time(),0.066
+4,50 ms,Sys.time(), touchstone loaded,0.0431578
+4,fast,Sys.time(),1.12057e-05
+4,50 ms,Sys.time(),0.0424714
+4,allocating,bench alone,0.158406
+4,fast,Sys.time(), touchstone loaded,7.62939e-06
+4,allocating,today,0.176268
+4,1 ms,today,0.00114972
+4,allocating,proc.time(),0.063
+4,allocating,Sys.time(),0.0529921
+4,fast,today,8.96107e-06
+4,1 ms,Sys.time(),0.00108266
+4,fast,bench alone,1.8748e-05
+4,1 ms,proc.time(),0.001
+4,50 ms,proc.time(),0.044
+4,1 ms,Sys.time(), touchstone loaded,0.0012641
+4,50 ms,today,0.0405312
+4,fast,proc.time(),0
+4,1 ms,bench alone,0.00116356
+4,50 ms,bench alone,0.0408721
+4,allocating,Sys.time(), touchstone loaded,0.177675
+5,allocating,proc.time(),0.064
+5,fast,today,9.12207e-06
+5,50 ms,bench alone,0.0419018
+5,allocating,bench alone,0.158038
+5,50 ms,proc.time(),0.04
+5,50 ms,Sys.time(), touchstone loaded,0.0430384
+5,fast,proc.time(),0
+5,50 ms,Sys.time(),0.0390441
+5,1 ms,bench alone,0.0010826
+5,allocating,Sys.time(),0.0596282
+5,1 ms,today,0.00113674
+5,1 ms,Sys.time(), touchstone loaded,0.00100875
+5,allocating,Sys.time(), touchstone loaded,0.179892
+5,fast,bench alone,7.61903e-06
+5,50 ms,today,0.0414501
+5,1 ms,Sys.time(),0.00115466
+5,1 ms,proc.time(),0.001
+5,fast,Sys.time(),1.09673e-05
+5,allocating,today,0.165491
+5,fast,Sys.time(), touchstone loaded,5.96046e-06
+6,allocating,Sys.time(), touchstone loaded,0.170682
+6,allocating,proc.time(),0.062
+6,fast,today,8.39808e-06
+6,fast,Sys.time(), touchstone loaded,6.4373e-06
+6,allocating,bench alone,0.164368
+6,fast,Sys.time(),1.95503e-05
+6,50 ms,Sys.time(), touchstone loaded,0.0429425
+6,50 ms,today,0.041761
+6,50 ms,bench alone,0.0410375
+6,fast,proc.time(),0
+6,1 ms,proc.time(),0.001
+6,50 ms,proc.time(),0.066
+6,50 ms,Sys.time(),0.0449231
+6,1 ms,today,0.00200902
+6,1 ms,Sys.time(), touchstone loaded,0.00117016
+6,allocating,Sys.time(),0.0647345
+6,1 ms,bench alone,0.00132988
+6,1 ms,Sys.time(),0.00118852
+6,fast,bench alone,8.01112e-06
+6,allocating,today,0.203629
+7,fast,proc.time(),0
+7,allocating,today,0.19402
+7,allocating,Sys.time(), touchstone loaded,0.222063
+7,fast,bench alone,7.35908e-06
+7,50 ms,Sys.time(), touchstone loaded,0.0573092
+7,allocating,proc.time(),0.066
+7,allocating,bench alone,0.164006
+7,1 ms,Sys.time(), touchstone loaded,0.00106525
+7,fast,Sys.time(),1.00136e-05
+7,1 ms,bench alone,0.00111265
+7,50 ms,Sys.time(),0.0427146
+7,1 ms,proc.time(),0.002
+7,50 ms,bench alone,0.0425824
+7,50 ms,proc.time(),0.044
+7,allocating,Sys.time(),0.0639226
+7,fast,today,9.36794e-06
+7,50 ms,today,0.0411881
+7,fast,Sys.time(), touchstone loaded,5.48363e-06
+7,1 ms,Sys.time(),0.00110817
+7,1 ms,today,0.00126109
+8,allocating,proc.time(),0.067
+8,50 ms,Sys.time(), touchstone loaded,0.0497985
+8,1 ms,Sys.time(), touchstone loaded,0.0011394
+8,1 ms,today,0.00115624
+8,allocating,today,0.175713
+8,fast,Sys.time(),1.07288e-05
+8,allocating,bench alone,0.165121
+8,1 ms,proc.time(),0.001
+8,50 ms,proc.time(),0.041
+8,fast,today,1.02239e-05
+8,fast,Sys.time(), touchstone loaded,7.62939e-06
+8,50 ms,today,0.0385644
+8,allocating,Sys.time(),0.0650604
+8,1 ms,bench alone,0.00100272
+8,50 ms,Sys.time(),0.0476499
+8,fast,bench alone,3.6084e-05
+8,1 ms,Sys.time(),0.00135112
+8,fast,proc.time(),0
+8,allocating,Sys.time(), touchstone loaded,0.180395
+8,50 ms,bench alone,0.0415298
+9,allocating,today,0.196577
+9,50 ms,today,0.0569479
+9,fast,bench alone,7.02997e-06
+9,fast,Sys.time(), touchstone loaded,9.53674e-06
+9,1 ms,Sys.time(), touchstone loaded,0.00125909
+9,1 ms,bench alone,0.00106722
+9,fast,today,9.70799e-06
+9,50 ms,bench alone,0.0407865
+9,fast,Sys.time(),1.09673e-05
+9,50 ms,Sys.time(), touchstone loaded,0.0415649
+9,50 ms,Sys.time(),0.0412753
+9,allocating,Sys.time(),0.0661983
+9,50 ms,proc.time(),0.04
+9,1 ms,proc.time(),0.001
+9,fast,proc.time(),0
+9,allocating,bench alone,0.161957
+9,allocating,Sys.time(), touchstone loaded,0.246445
+9,allocating,proc.time(),0.063
+9,1 ms,Sys.time(),0.00183558
+9,1 ms,today,0.00163855
+10,1 ms,today,0.00121887
+10,fast,Sys.time(),9.77516e-06
+10,1 ms,Sys.time(), touchstone loaded,0.00119877
+10,fast,bench alone,8.41497e-06
+10,allocating,bench alone,0.154712
+10,allocating,Sys.time(), touchstone loaded,0.171455
+10,allocating,Sys.time(),0.0728087
+10,1 ms,proc.time(),0.002
+10,50 ms,proc.time(),0.041
+10,1 ms,Sys.time(),0.00167847
+10,50 ms,bench alone,0.0419237
+10,allocating,today,0.191457
+10,fast,Sys.time(), touchstone loaded,1.14441e-05
+10,50 ms,Sys.time(), touchstone loaded,0.0391631
+10,fast,today,9.98692e-06
+10,fast,proc.time(),0
+10,1 ms,bench alone,0.00182222
+10,50 ms,Sys.time(),0.0399859
+10,allocating,proc.time(),0.069
+10,50 ms,today,0.041483
+11,fast,Sys.time(),9.53674e-06
+11,1 ms,proc.time(),0.001
+11,allocating,Sys.time(), touchstone loaded,0.174392
+11,1 ms,Sys.time(), touchstone loaded,0.00125146
+11,1 ms,Sys.time(),0.00137138
+11,50 ms,Sys.time(),0.0463765
+11,allocating,proc.time(),0.116
+11,fast,Sys.time(), touchstone loaded,6.19888e-06
+11,allocating,bench alone,0.149065
+11,allocating,today,0.190962
+11,fast,bench alone,8.11403e-06
+11,fast,today,1.07939e-05
+11,50 ms,proc.time(),0.06
+11,50 ms,Sys.time(), touchstone loaded,0.0441067
+11,50 ms,bench alone,0.0403487
+11,allocating,Sys.time(),0.061487
+11,fast,proc.time(),0
+11,1 ms,bench alone,0.00113478
+11,50 ms,today,0.0453796
+11,1 ms,today,0.00130127
+12,allocating,today,0.162331
+12,1 ms,Sys.time(), touchstone loaded,0.00109744
+12,fast,proc.time(),0
+12,fast,today,9.33104e-06
+12,50 ms,bench alone,0.0384902
+12,1 ms,bench alone,0.00108005
+12,1 ms,proc.time(),0.001
+12,50 ms,Sys.time(),0.0466981
+12,1 ms,Sys.time(),0.000881195
+12,fast,Sys.time(), touchstone loaded,8.58307e-06
+12,allocating,Sys.time(),0.0648599
+12,fast,bench alone,7.494e-06
+12,allocating,Sys.time(), touchstone loaded,0.159726
+12,allocating,proc.time(),0.063
+12,50 ms,today,0.0408633
+12,1 ms,today,0.00116324
+12,fast,Sys.time(),8.82149e-06
+12,50 ms,Sys.time(), touchstone loaded,0.0405154
+12,allocating,bench alone,0.153205
+12,50 ms,proc.time(),0.045
+13,1 ms,bench alone,0.00125343
+13,1 ms,today,0.001277
+13,fast,Sys.time(), touchstone loaded,9.77516e-06
+13,fast,Sys.time(),9.53674e-06
+13,allocating,Sys.time(),0.0620906
+13,allocating,today,0.166369
+13,50 ms,Sys.time(),0.0419068
+13,allocating,proc.time(),0.052
+13,fast,bench alone,7.55e-06
+13,allocating,bench alone,0.140974
+13,allocating,Sys.time(), touchstone loaded,0.174642
+13,50 ms,proc.time(),0.041
+13,50 ms,Sys.time(), touchstone loaded,0.0397053
+13,fast,proc.time(),0
+13,1 ms,Sys.time(),0.0011518
+13,50 ms,bench alone,0.0445857
+13,1 ms,Sys.time(), touchstone loaded,0.00124359
+13,50 ms,today,0.0414249
+13,1 ms,proc.time(),0.001
+13,fast,today,1.00491e-05
+14,1 ms,today,0.00128763
+14,50 ms,Sys.time(), touchstone loaded,0.0409868
+14,1 ms,Sys.time(),0.00112438
+14,fast,Sys.time(),1.14441e-05
+14,allocating,Sys.time(),0.0556526
+14,50 ms,Sys.time(),0.0410068
+14,50 ms,bench alone,0.0358418
+14,allocating,Sys.time(), touchstone loaded,0.164821
+14,fast,Sys.time(), touchstone loaded,7.39098e-06
+14,allocating,bench alone,0.172609
+14,allocating,today,0.167671
+14,allocating,proc.time(),0.063
+14,fast,proc.time(),0
+14,1 ms,proc.time(),0.001
+14,1 ms,bench alone,0.00108832
+14,50 ms,proc.time(),0.06
+14,1 ms,Sys.time(), touchstone loaded,0.00120282
+14,50 ms,today,0.0377749
+14,fast,bench alone,7.77305e-06
+14,fast,today,1.0427e-05
+15,allocating,proc.time(),0.063
+15,50 ms,proc.time(),0.045
+15,1 ms,today,0.00119878
+15,1 ms,Sys.time(), touchstone loaded,0.00112343
+15,1 ms,proc.time(),0.001
+15,50 ms,Sys.time(), touchstone loaded,0.0586135
+15,1 ms,Sys.time(),0.00169992
+15,fast,Sys.time(),9.77516e-06
+15,fast,today,1.0117e-05
+15,allocating,today,0.182558
+15,allocating,Sys.time(), touchstone loaded,0.18975
+15,allocating,Sys.time(),0.0617144
+15,fast,Sys.time(), touchstone loaded,1.00136e-05
+15,fast,bench alone,1.0472e-05
+15,50 ms,today,0.0467144
+15,fast,proc.time(),0
+15,1 ms,bench alone,0.000996561
+15,50 ms,bench alone,0.0583564
+15,50 ms,Sys.time(),0.0431981
+15,allocating,bench alone,0.166608
+16,1 ms,today,0.00124549
+16,50 ms,bench alone,0.041355
+16,1 ms,bench alone,0.00104788
+16,allocating,Sys.time(),0.066514
+16,fast,proc.time(),0
+16,50 ms,today,0.0485346
+16,allocating,Sys.time(), touchstone loaded,0.1922
+16,allocating,proc.time(),0.065
+16,1 ms,Sys.time(), touchstone loaded,0.00169778
+16,50 ms,proc.time(),0.041
+16,fast,bench alone,7.8351e-06
+16,allocating,bench alone,0.162873
+16,50 ms,Sys.time(), touchstone loaded,0.0609269
+16,fast,today,2.1209e-05
+16,50 ms,Sys.time(),0.0458062
+16,1 ms,Sys.time(),0.000812292
+16,fast,Sys.time(),1.5974e-05
+16,1 ms,proc.time(),0.001
+16,fast,Sys.time(), touchstone loaded,6.19888e-06
+16,allocating,today,0.184754
+17,1 ms,today,0.00127322
+17,50 ms,Sys.time(), touchstone loaded,0.0403085
+17,50 ms,Sys.time(),0.0420649
+17,fast,bench alone,1.0887e-05
+17,allocating,proc.time(),0.061
+17,allocating,today,0.174803
+17,fast,today,1.66351e-05
+17,1 ms,Sys.time(), touchstone loaded,0.00106978
+17,50 ms,today,0.0415519
+17,allocating,bench alone,0.150521
+17,allocating,Sys.time(),0.104421
+17,1 ms,Sys.time(),0.000929832
+17,50 ms,proc.time(),0.041
+17,1 ms,bench alone,0.00103268
+17,50 ms,bench alone,0.0439031
+17,1 ms,proc.time(),0.002
+17,fast,proc.time(),0
+17,allocating,Sys.time(), touchstone loaded,0.159574
+17,fast,Sys.time(), touchstone loaded,7.62939e-06
+17,fast,Sys.time(),9.77516e-06
+18,1 ms,proc.time(),0.001
+18,fast,proc.time(),0
+18,1 ms,bench alone,0.00157314
+18,50 ms,bench alone,0.0500085
+18,allocating,Sys.time(),0.0603971
+18,50 ms,Sys.time(),0.0417261
+18,fast,Sys.time(),1.14441e-05
+18,1 ms,Sys.time(), touchstone loaded,0.00160265
+18,1 ms,today,0.00144158
+18,fast,Sys.time(), touchstone loaded,1.0252e-05
+18,50 ms,proc.time(),0.04
+18,allocating,proc.time(),0.058
+18,fast,bench alone,7.311e-06
+18,allocating,Sys.time(), touchstone loaded,0.171918
+18,1 ms,Sys.time(),0.00138807
+18,fast,today,8.83499e-06
+18,allocating,bench alone,0.164455
+18,allocating,today,0.22408
+18,50 ms,today,0.040868
+18,50 ms,Sys.time(), touchstone loaded,0.0366061
+19,allocating,Sys.time(), touchstone loaded,0.166502
+19,allocating,proc.time(),0.066
+19,fast,today,9.61614e-06
+19,allocating,Sys.time(),0.0651951
+19,1 ms,bench alone,0.00100202
+19,fast,bench alone,1.0687e-05
+19,1 ms,Sys.time(), touchstone loaded,0.00103688
+19,50 ms,Sys.time(),0.0415983
+19,50 ms,proc.time(),0.04
+19,1 ms,proc.time(),0.002
+19,50 ms,today,0.0387873
+19,50 ms,Sys.time(), touchstone loaded,0.0399611
+19,fast,Sys.time(),1.50204e-05
+19,fast,Sys.time(), touchstone loaded,5.24521e-06
+19,allocating,today,0.160173
+19,fast,proc.time(),0
+19,allocating,bench alone,0.160769
+19,1 ms,Sys.time(),0.00133586
+19,1 ms,today,0.00118444
+19,50 ms,bench alone,0.0383538
+20,fast,Sys.time(),1.3113e-05
+20,1 ms,today,0.00136242
+20,50 ms,today,0.0475921
+20,fast,bench alone,6.94999e-06
+20,50 ms,Sys.time(),0.0370374
+20,50 ms,proc.time(),0.042
+20,allocating,Sys.time(), touchstone loaded,0.17536
+20,allocating,bench alone,0.223112
+20,50 ms,Sys.time(), touchstone loaded,0.0441818
+20,fast,today,1.0939e-05
+20,1 ms,bench alone,0.00163859
+20,50 ms,bench alone,0.0568143
+20,fast,Sys.time(), touchstone loaded,7.15256e-06
+20,1 ms,Sys.time(),0.00180006
+20,allocating,Sys.time(),0.0758023
+20,allocating,today,0.211317
+20,1 ms,Sys.time(), touchstone loaded,0.00106478
+20,allocating,proc.time(),0.063
+20,1 ms,proc.time(),0.002
+20,fast,proc.time(),0
+21,allocating,Sys.time(), touchstone loaded,0.213608
+21,allocating,today,0.198126
+21,allocating,bench alone,0.173737
+21,fast,bench alone,7.79505e-06
+21,50 ms,Sys.time(), touchstone loaded,0.0519032
+21,1 ms,today,0.00180308
+21,1 ms,Sys.time(),0.00103331
+21,fast,Sys.time(), touchstone loaded,7.86781e-06
+21,50 ms,today,0.0527621
+21,fast,today,1.02459e-05
+21,1 ms,bench alone,0.00134594
+21,fast,proc.time(),0
+21,1 ms,Sys.time(), touchstone loaded,0.00158548
+21,50 ms,bench alone,0.0486685
+21,allocating,Sys.time(),0.0965371
+21,fast,Sys.time(),1.14441e-05
+21,50 ms,Sys.time(),0.0498378
+21,50 ms,proc.time(),0.071
+21,allocating,proc.time(),0.096
+21,1 ms,proc.time(),0.002
+22,allocating,bench alone,0.232639
+22,1 ms,proc.time(),0.002
+22,fast,bench alone,7.48492e-06
+22,fast,Sys.time(), touchstone loaded,1.14441e-05
+22,50 ms,proc.time(),0.046
+22,50 ms,Sys.time(), touchstone loaded,0.0467134
+22,allocating,proc.time(),0.083
+22,allocating,Sys.time(), touchstone loaded,0.224437
+22,1 ms,Sys.time(), touchstone loaded,0.00162196
+22,fast,proc.time(),0
+22,fast,today,1.0089e-05
+22,50 ms,bench alone,0.0702432
+22,1 ms,today,0.00108297
+22,50 ms,Sys.time(),0.0512471
+22,fast,Sys.time(),1.07288e-05
+22,1 ms,Sys.time(),0.00108886
+22,allocating,today,0.229931
+22,allocating,Sys.time(),0.0665543
+22,1 ms,bench alone,0.00125617
+22,50 ms,today,0.05578
+23,allocating,today,0.196432
+23,fast,bench alone,1.0926e-05
+23,1 ms,today,0.001129
+23,fast,proc.time(),0
+23,50 ms,Sys.time(), touchstone loaded,0.0427463
+23,fast,Sys.time(), touchstone loaded,4.52995e-06
+23,allocating,bench alone,0.176952
+23,1 ms,Sys.time(),0.00114226
+23,50 ms,today,0.0541037
+23,allocating,Sys.time(),0.066514
+23,50 ms,bench alone,0.0377358
+23,50 ms,proc.time(),0.044
+23,fast,today,1.27191e-05
+23,1 ms,bench alone,0.00156116
+23,allocating,proc.time(),0.07
+23,allocating,Sys.time(), touchstone loaded,0.140941
+23,fast,Sys.time(),9.53674e-06
+23,1 ms,proc.time(),0.001
+23,1 ms,Sys.time(), touchstone loaded,0.00122333
+23,50 ms,Sys.time(),0.0375245
+24,fast,Sys.time(), touchstone loaded,7.39098e-06
+24,1 ms,Sys.time(), touchstone loaded,0.00109005
+24,50 ms,today,0.0433099
+24,50 ms,Sys.time(),0.0400536
+24,50 ms,Sys.time(), touchstone loaded,0.0522778
+24,allocating,Sys.time(),0.0696721
+24,fast,today,8.80205e-06
+24,fast,Sys.time(),1.09673e-05
+24,50 ms,bench alone,0.0390566
+24,1 ms,bench alone,0.00115587
+24,fast,proc.time(),0
+24,allocating,today,0.157051
+24,1 ms,proc.time(),0.001
+24,50 ms,proc.time(),0.05
+24,1 ms,Sys.time(),0.000827551
+24,fast,bench alone,6.92904e-06
+24,allocating,Sys.time(), touchstone loaded,0.181385
+24,1 ms,today,0.00119932
+24,allocating,bench alone,0.154594
+24,allocating,proc.time(),0.059
+25,fast,proc.time(),0
+25,fast,Sys.time(),1.14441e-05
+25,50 ms,proc.time(),0.035
+25,50 ms,bench alone,0.0388491
+25,fast,Sys.time(), touchstone loaded,9.29832e-06
+25,50 ms,today,0.0385369
+25,fast,bench alone,7.46199e-06
+25,1 ms,Sys.time(),0.00156093
+25,1 ms,proc.time(),0.001
+25,50 ms,Sys.time(), touchstone loaded,0.0369833
+25,1 ms,bench alone,0.00088555
+25,allocating,today,0.18347
+25,fast,today,9.98704e-06
+25,1 ms,Sys.time(), touchstone loaded,0.00141168
+25,1 ms,today,0.000958509
+25,allocating,Sys.time(), touchstone loaded,0.244377
+25,allocating,proc.time(),0.075
+25,allocating,Sys.time(),0.0972371
+25,50 ms,Sys.time(),0.0415633
+25,allocating,bench alone,0.138917
+26,1 ms,Sys.time(), touchstone loaded,0.001436
+26,50 ms,today,0.0409488
+26,50 ms,Sys.time(),0.0405285
+26,fast,bench alone,6.98108e-06
+26,fast,today,8.37795e-06
+26,fast,Sys.time(), touchstone loaded,9.05991e-06
+26,fast,proc.time(),0
+26,allocating,Sys.time(),0.0541744
+26,allocating,today,0.154559
+26,allocating,Sys.time(), touchstone loaded,0.167802
+26,1 ms,bench alone,0.00116895
+26,50 ms,bench alone,0.036488
+26,allocating,bench alone,0.158114
+26,1 ms,Sys.time(),0.00123429
+26,1 ms,today,0.00116802
+26,allocating,proc.time(),0.054
+26,50 ms,proc.time(),0.061
+26,1 ms,proc.time(),0.001
+26,fast,Sys.time(),1.33514e-05
+26,50 ms,Sys.time(), touchstone loaded,0.037477
+27,allocating,proc.time(),0.058
+27,1 ms,Sys.time(),0.000936985
+27,50 ms,Sys.time(), touchstone loaded,0.0398128
+27,fast,today,7.60902e-06
+27,allocating,Sys.time(), touchstone loaded,0.16829
+27,fast,Sys.time(),1.16825e-05
+27,allocating,Sys.time(),0.0678961
+27,50 ms,Sys.time(),0.0435405
+27,allocating,today,0.162944
+27,fast,proc.time(),0
+27,allocating,bench alone,0.153274
+27,50 ms,today,0.0600783
+27,1 ms,proc.time(),0.002
+27,1 ms,Sys.time(), touchstone loaded,0.000837564
+27,fast,bench alone,8.02602e-06
+27,fast,Sys.time(), touchstone loaded,1.14441e-05
+27,1 ms,today,0.00172065
+27,50 ms,bench alone,0.0409782
+27,1 ms,bench alone,0.00105458
+27,50 ms,proc.time(),0.06
+28,fast,bench alone,8.33999e-06
+28,1 ms,proc.time(),0.001
+28,allocating,Sys.time(), touchstone loaded,0.183153
+28,1 ms,today,0.00120948
+28,allocating,proc.time(),0.059
+28,50 ms,Sys.time(),0.0343943
+28,fast,today,1.0531e-05
+28,fast,Sys.time(), touchstone loaded,7.15256e-06
+28,1 ms,Sys.time(),0.000951529
+28,fast,Sys.time(),9.29832e-06
+28,50 ms,proc.time(),0.043
+28,allocating,Sys.time(),0.0658114
+28,50 ms,today,0.0420722
+28,allocating,today,0.213143
+28,allocating,bench alone,0.18081
+28,1 ms,Sys.time(), touchstone loaded,0.00159883
+28,1 ms,bench alone,0.0014768
+28,fast,proc.time(),0.001
+28,50 ms,bench alone,0.0547921
+28,50 ms,Sys.time(), touchstone loaded,0.0588558
+29,fast,today,1.4758e-05
+29,1 ms,Sys.time(),0.00107884
+29,fast,Sys.time(),1.0252e-05
+29,50 ms,today,0.0493377
+29,allocating,Sys.time(),0.0853088
+29,50 ms,Sys.time(), touchstone loaded,0.0418234
+29,50 ms,proc.time(),0.049
+29,allocating,Sys.time(), touchstone loaded,0.195909
+29,1 ms,today,0.00174223
+29,allocating,today,0.160417
+29,fast,Sys.time(), touchstone loaded,6.19888e-06
+29,fast,bench alone,7.79598e-06
+29,1 ms,bench alone,0.000982479
+29,fast,proc.time(),0
+29,50 ms,Sys.time(),0.0433159
+29,1 ms,proc.time(),0.001
+29,50 ms,bench alone,0.0431709
+29,1 ms,Sys.time(), touchstone loaded,0.00111222
+29,allocating,bench alone,0.204661
+29,allocating,proc.time(),0.057
+30,1 ms,proc.time(),0.001
+30,1 ms,bench alone,0.00103134
+30,1 ms,today,0.00122232
+30,50 ms,Sys.time(),0.0361865
+30,fast,Sys.time(),9.53674e-06
+30,allocating,today,0.162889
+30,50 ms,proc.time(),0.041
+30,1 ms,Sys.time(), touchstone loaded,0.00129294
+30,allocating,Sys.time(), touchstone loaded,0.157568
+30,50 ms,today,0.0531958
+30,fast,proc.time(),0
+30,1 ms,Sys.time(),0.00171304
+30,fast,today,1.184e-05
+30,50 ms,Sys.time(), touchstone loaded,0.0411079
+30,allocating,bench alone,0.131857
+30,allocating,Sys.time(),0.0655372
+30,allocating,proc.time(),0.068
+30,50 ms,bench alone,0.0358027
+30,fast,Sys.time(), touchstone loaded,6.19888e-06
+30,fast,bench alone,1.173e-05

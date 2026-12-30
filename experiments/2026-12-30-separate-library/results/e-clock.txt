@@ -1,0 +1,34 @@
+
+## Milliseconds for one evaluation in a fresh process, 30 processes per cell
+
+- fast: `sum(x)`
+  - today: median 0.0100, quartiles 0.0093 to 0.0106, mean 0.0106, sd 0.0027
+  - bench alone: median 0.0079, quartiles 0.0075 to 0.0084, mean 0.0095, sd 0.0055; median minus today -0.0021 [-0.0026, -0.0016]
+  - Sys.time(): median 0.0108, quartiles 0.0098 to 0.0114, mean 0.0113, sd 0.0023; median minus today 0.0008 [-0.0000, 0.0015]
+  - Sys.time(), touchstone loaded: median 0.0075, quartiles 0.0062 to 0.0095, mean 0.0079, sd 0.0020; median minus today -0.0025 [-0.0036, -0.0012]
+  - proc.time(): median 0.0000, quartiles 0.0000 to 0.0000, mean 0.0333, sd 0.1826; median minus today -0.0100 [-0.0103, -0.0096]
+- 1 ms: `sort(x)`
+  - today: median 1.2528, quartiles 1.1721 to 1.3471, mean 1.3183, sd 0.2388
+  - bench alone: median 1.1453, quartiles 1.0496 to 1.3115, mean 1.2141, sd 0.2428; median minus today -0.1074 [-0.1915, -0.0111]
+  - Sys.time(): median 1.1526, quartiles 1.0551 to 1.3663, mean 1.2276, sd 0.2896; median minus today -0.1001 [-0.1747, 0.0400]
+  - Sys.time(), touchstone loaded: median 1.2008, quartiles 1.1011 to 1.2857, mean 1.2434, sd 0.2080; median minus today -0.0520 [-0.1262, 0.0392]
+  - proc.time(): median 1.0000, quartiles 1.0000 to 1.7500, mean 1.2667, sd 0.4498; median minus today -0.2528 [-0.2823, -0.1988]
+- 50 ms: `sort(x)`
+  - today: median 41.9166, quartiles 40.8882 to 48.4187, mean 45.1167, sd 6.1548
+  - bench alone: median 41.4771, quartiles 39.3797 to 43.9193, mean 43.7201, sd 7.5691; median minus today -0.4395 [-5.6794, 1.0650]
+  - Sys.time(): median 42.0178, quartiles 40.6481 to 44.5774, mean 42.7184, sd 4.2034; median minus today 0.1012 [-5.1209, 1.5778]
+  - Sys.time(), touchstone loaded: median 41.6942, quartiles 40.0479 to 46.0805, mean 44.3603, sd 7.0084; median minus today -0.2224 [-5.4583, 1.7976]
+  - proc.time(): median 43.5000, quartiles 41.0000 to 48.2500, mean 46.4333, sd 9.1903; median minus today 1.5834 [-4.4871, 3.5170]
+- allocating: `lapply(1:1e+05, function(i) c(i, i))`
+  - today: median 179.4133, quartiles 164.5021 to 196.5410, mean 183.1073, sd 21.1601
+  - bench alone: median 162.4148, quartiles 154.6238 to 172.1689, mean 168.2371, sd 25.4738; median minus today -16.9985 [-31.8693, -4.1794]
+  - Sys.time(): median 66.0049, quartiles 62.5486 to 69.2281, mean 69.7123, sd 13.2012; median minus today -113.4084 [-127.4404, -100.7338]
+  - Sys.time(), touchstone loaded: median 175.4135, quartiles 168.8882 to 191.5877, mean 184.0228, sd 25.5512; median minus today -3.9998 [-18.3471, 11.1128]
+  - proc.time(): median 63.5000, quartiles 61.2500 to 67.7500, mean 67.4333, sd 13.0349; median minus today -115.9133 [-129.7386, -102.4908]
+
+## Resolution of the clocks: smallest step seen in 1e5 readings, in microseconds
+
+- Sys.time(): 1.67
+- proc.time(): 1000
+- bench::hires_time(): 0.477
+- spacing of doubles at the current Unix time: 0.238

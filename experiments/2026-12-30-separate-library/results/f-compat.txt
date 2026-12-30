@@ -1,0 +1,321 @@
+
+## Installation, directory with a space and branch with a slash
+
+- today: feature%2Fx/toy/DESCRIPTION main/toy/DESCRIPTION
+- prototype: feature%2Fx/toy/DESCRIPTION main/toy/DESCRIPTION
+
+## The benchmark sees the package of the branch
+
+- today: feature
+- prototype: feature
+
+## An R process that the benchmark starts sees it too
+
+- today: FALSE
+- prototype: TRUE
+
+## Quasiquotation: value, data frame, function
+
+- today: 13
+- prototype: 13
+
+## Missing arguments and function definitions in the expression
+
+- today: 3, 5
+- prototype: 3, 5
+
+## Local variables of expr_before_benchmark are visible in the benchmark
+
+- today: visible
+- prototype: visible
+
+## Variables of touchstone itself are visible in the benchmark
+
+- today: branch block dir_touchstone
+- prototype:
+
+## Search path in the benchmark
+
+- today: .GlobalEnv, <environment: namespace:touchstone>, Autoloads, tools:callr
+- prototype: .GlobalEnv, package:touchstone, Autoloads
+
+## An option set in the script
+
+- today: not passed on
+- prototype: not passed on
+
+## An environment variable set in the script
+
+- today: passed on
+- prototype: passed on
+
+## .Rprofile in the root of the package
+
+- today: read
+- prototype: not read
+
+## Records with another option touchstone.dir
+
+- today: record in the chosen directory: FALSE ; in ./touchstone: TRUE
+- prototype: record in the chosen directory: TRUE ; in ./touchstone: FALSE
+
+## Error in the benchmark
+
+- today:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error:
+    ! in callr subprocess.
+    Caused by error:
+    ! boom {braces}
+    Backtrace:
+         ▆
+      1. ├─global run(x = toy::f(1))
+      2. │ ├─base::suppressMessages(...)
+      3. │ │ └─base::withCallingHandlers(...)
+      4. │ └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5. │   └─purrr::pmap(...)
+      6. │     └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+      7. │       ├─purrr:::with_indexed_errors(...)
+      8. │       │ └─base::withCallingHandlers(...)
+      9. │       └─touchstone (local) .f(block = .l_1_i, branch = .l_2_i, ...)
+     10. │         └─touchstone:::benchmark_run_iteration(...)
+     11. │           └─callr::r(...)
+     12. │             └─callr:::get_result(output = out, options)
+     13. │               └─throw(callr_remote_error(remerr, output), parent = fix_msg(remerr[[3]]))
+     14. │                 └─base::signalCondition(cond)
+     15. └─purrr (local) `<fn>`(`<cllr_st_>`)
+     16.   └─cli::cli_abort(...)
+     17.     └─rlang::abort(...)
+    Execution halted
+    Ran 1/1 deferred expressions
+    exit status: 1
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ boom {braces}
+    ℹ In: benchmark
+    ℹ Traceback:
+      1. toy::f(1)
+      2. g(x)
+      3. stop("boom {braces}")
+    Backtrace:
+         ▆
+      1. └─global run(x = toy::f(1))
+      2.   ├─base::suppressMessages(...)
+      3.   │ └─base::withCallingHandlers(...)
+      4.   └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5.     └─purrr::pmap(...)
+      6.       └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+      7.         ├─purrr:::with_indexed_errors(...)
+      8.         │ └─base::withCallingHandlers(...)
+      9.         └─touchstone (local) .f(block = .l_1_i, branch = .l_2_i, ...)
+     10.           └─touchstone:::benchmark_run_iteration(...)
+     11.             └─cli::cli_abort(msg)
+     12.               └─rlang::abort(...)
+    Execution halted
+    Ran 1/1 deferred expressions
+    exit status: 1
+
+## Error in expr_before_benchmark
+
+- today:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error:
+    ! in callr subprocess.
+    Caused by error:
+    ! there is no package called ‘notthere’
+    Backtrace:
+         ▆
+      1. ├─global run(expr_before_benchmark = library(notthere), x = 1)
+      2. │ ├─base::suppressMessages(...)
+      3. │ │ └─base::withCallingHandlers(...)
+      4. │ └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5. │   └─purrr::pmap(...)
+      6. │     └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+    exit status: 1
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ there is no package called ‘notthere’
+    ℹ In: expr_before_benchmark
+    ℹ Traceback:
+      1. library(notthere)
+      2. stop(packageNotFoundError(package, lib.loc, sys.call()))
+    Backtrace:
+         ▆
+      1. └─global run(expr_before_benchmark = library(notthere), x = 1)
+      2.   ├─base::suppressMessages(...)
+      3.   │ └─base::withCallingHandlers(...)
+    exit status: 1
+
+## Warning and output in the benchmark
+
+- today: finished
+- prototype: finished
+
+## Output before an error
+
+- today:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error:
+    ! in callr subprocess.
+    Caused by error:
+    ! boom
+    Backtrace:
+         ▆
+      1. ├─global run(...)
+      2. │ ├─base::suppressMessages(...)
+      3. │ │ └─base::withCallingHandlers(...)
+      4. │ └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5. │   └─purrr::pmap(...)
+      6. │     └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+      7. │       ├─purrr:::with_indexed_errors(...)
+      8. │       │ └─base::withCallingHandlers(...)
+      9. │       └─touchstone (local) .f(block = .l_1_i, branch = .l_2_i, ...)
+     10. │         └─touchstone:::benchmark_run_iteration(...)
+     11. │           └─callr::r(...)
+     12. │             └─callr:::get_result(output = out, options)
+     13. │               └─throw(callr_remote_error(remerr, output), parent = fix_msg(remerr[[3]]))
+     14. │                 └─base::signalCondition(cond)
+     15. └─purrr (local) `<fn>`(`<cllr_st_>`)
+     16.   └─cli::cli_abort(...)
+     17.     └─rlang::abort(...)
+    exit status: 1
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ boom
+    ℹ In: benchmark
+    ℹ Traceback:
+      1. stop("boom")
+    ℹ Output:
+      [1] "some output"
+    Backtrace:
+         ▆
+      1. └─global run(...)
+      2.   ├─base::suppressMessages(...)
+      3.   │ └─base::withCallingHandlers(...)
+      4.   └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5.     └─purrr::pmap(...)
+      6.       └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+      7.         ├─purrr:::with_indexed_errors(...)
+      8.         │ └─base::withCallingHandlers(...)
+      9.         └─touchstone (local) .f(block = .l_1_i, branch = .l_2_i, ...)
+     10.           └─touchstone:::benchmark_run_iteration(...)
+     11.             └─cli::cli_abort(msg)
+     12.               └─rlang::abort(...)
+    Execution halted
+    exit status: 1
+
+## The process is killed
+
+- today:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error:
+    ! callr subprocess failed: could not start R, exited with non-zero status, has crashed or was killed
+    Backtrace:
+         ▆
+      1. ├─global run(x = tools::pskill(Sys.getpid(), 9))
+      2. │ ├─base::suppressMessages(...)
+      3. │ │ └─base::withCallingHandlers(...)
+      4. │ └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5. │   └─purrr::pmap(...)
+      6. │     └─purrr:::pmap_(.type = "list", .l, .f, ..., .progress = .progress)
+    exit status: 1
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ The process ended without a result, exit status -9.
+    Backtrace:
+         ▆
+      1. └─global run(x = tools::pskill(Sys.getpid(), 9))
+      2.   ├─base::suppressMessages(...)
+      3.   │ └─base::withCallingHandlers(...)
+      4.   └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5.     └─purrr::pmap(...)
+    exit status: 1
+
+## The benchmark calls quit()
+
+- today:
+    Ran 1/1 deferred expressions
+    exit status: 0
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ The process ended without a result, exit status 0.
+    Backtrace:
+         ▆
+      1. └─global run(x = quit())
+      2.   ├─base::suppressMessages(...)
+      3.   │ └─base::withCallingHandlers(...)
+      4.   └─touchstone::benchmark_run(..., branches = "feature/x", n = 1)
+      5.     └─purrr::pmap(...)
+    exit status: 1
+
+## Timeout, only with the prototype
+
+- prototype:
+    Error in `purrr::pmap()`:
+    ℹ In index: 1.
+    Caused by error in `benchmark_run_iteration()`:
+    ! Benchmark "x" failed on branch "feature/x".
+    ✖ Timed out.
+    Backtrace:
+         ▆
+      1. └─global run(x = Sys.sleep(20))
+    exit status: 1
+
+## path_pinned_asset() in the worker, separate libraries
+
+(a) stand-in on the search path, `touchstone::` rewritten in the runner
+
+- path_pinned_asset(), in the expression: works, namespaces loaded: 0
+- touchstone::path_pinned_asset(), in the expression: works, namespaces loaded: 0
+- path_pinned_asset(), in a file that is sourced: works, namespaces loaded: 0
+- touchstone::path_pinned_asset(), in a file that is sourced: fails, ✖ there is no package called ‘touchstone’
+
+(a') stub package without dependencies, called touchstone, behind the library of the branch
+
+- path_pinned_asset(), in the expression: works, namespaces loaded: 1
+- touchstone::path_pinned_asset(), in the expression: works, namespaces loaded: 1
+- path_pinned_asset(), in a file that is sourced: works, namespaces loaded: 1
+- touchstone::path_pinned_asset(), in a file that is sourced: works, namespaces loaded: 1
+
+(b) stand-in on the search path, library of touchstone at the end of the library path
+
+- path_pinned_asset(), in the expression: works, namespaces loaded: 0
+- touchstone::path_pinned_asset(), in the expression: works, namespaces loaded: 16
+- path_pinned_asset(), in a file that is sourced: works, namespaces loaded: 0
+- touchstone::path_pinned_asset(), in a file that is sourced: works, namespaces loaded: 16
+
+
+## path_pinned_asset() today
+
+- path_pinned_asset(), in the expression: works
+- touchstone::path_pinned_asset(), in the expression: works
+- path_pinned_asset(), in a file that is sourced: works
+- touchstone::path_pinned_asset(), in a file that is sourced: works
+
+## (b) with the snapshot in the shared library, where cli is older than touchstone needs
+
+- prototype: magrittr 2.0.5 touchstone, cli 3.6.0 shared-snapshot, credentials 2.0.3 touchstone, fs 2.1.0 touchstone, pillar 1.11.1 touchstone, glue 1.6.2 shared-snapshot, gert 2.5.0 touchstone, tibble 3.3.1 touchstone, vctrs 0.5.2 shared-snapshot, touchstone 0.0.0.9002 touchstone, lifecycle 1.0.3 shared-snapshot, openssl 3.0.0 touchstone, pkgconfig 2.0.3 touchstone, rlang 1.0.6 shared-snapshot, sys 3.4.3 touchstone, askpass 1.2.1 touchstone
+
+## The script calls the benchmarked package outside of benchmark_run(), separate libraries
+
+- toy, not a dependency of touchstone, head branch is feature/x: toy of branch feature
+- pillar, a dependency of touchstone: <work>/lib/touchstone/pillar

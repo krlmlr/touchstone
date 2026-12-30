@@ -1,0 +1,11 @@
+
+## Today
+
+
+48 tests, 148 expectations, 0 failures, 0 errors, 0 skipped
+
+## Prototype
+
+- test-utils.R | can assert no global installation | Expected `assert_no_global_installation()` to throw a error.
+
+48 tests, 148 expectations, 1 failures, 0 errors, 0 skipped

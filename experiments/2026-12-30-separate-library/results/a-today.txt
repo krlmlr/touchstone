@@ -1,0 +1,86 @@
+
+## Benchmark of pillar, global installation present
+
+    Error in `assert_no_global_installation()`:
+    ! Package pillar can be found on a non-touchstone library path.
+    ! This should not be the case - as the package should be installed in dedicated library paths for
+      benchmarking.
+    • To uninstall use `remove.packages("pillar", lib =
+      "<work>/lib/ci-with-pillar")`.
+    exit status: 1
+
+## Benchmark of pillar, global installation removed, as the action does
+
+    Error in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]) :
+      there is no package called ‘pillar’
+    Calls: loadNamespace ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+    Execution halted
+    exit status: 1
+
+## Benchmark of cli, global installation present
+
+    Error in `assert_no_global_installation()`:
+    ! Package cli can be found on a non-touchstone library path.
+    ! This should not be the case - as the package should be installed in dedicated library paths for
+      benchmarking.
+    • To uninstall use `remove.packages("cli", lib =
+      "<work>/lib/ci-with-cli")`.
+    exit status: 1
+
+## Benchmark of cli, global installation removed, as the action does
+
+    Error in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]) :
+      there is no package called ‘cli’
+    Calls: loadNamespace ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+    Execution halted
+    exit status: 1
+
+## Benchmark of gtable, which only the analysis needs, global installation removed
+
+    Saving 7 x 7 in image
+    ℹ No comment footer found. Using default.
+    exit status: 0
+    | Status | Name | Current | Incoming | Interval |
+    | :----- | :--: | :------ | :------: | :------: |
+    | :exclamation::snail: | `gtable` | 477µs | 50.9ms | [+10568.67%, +10595.04%] |
+
+## Every package of the dependency tree, global installation removed
+
+Packages in the tree: 49
+
+The run fails (20): callr, cli, dplyr, fs, generics, glue, lifecycle, magrittr, otel, pillar, pkgconfig, processx, ps, purrr, R6, rlang, tibble, tidyselect, vctrs, withr
+
+The run succeeds (29): askpass, bench, carrier, cpp11, crayon, credentials, curl, farver, gert, ggplot2, gtable, isoband, jsonlite, labeling, lobstr, mirai, nanonext, openssl, prettyunits, profmem, RColorBrewer, remotes, rstudioapi, S7, scales, sys, utf8, viridisLite, zip
+
+First error of each failure:
+
+- callr: there is no package called ‘callr’
+- cli: there is no package called ‘cli’
+- dplyr: Error in purrr::map_dfr(rlang::seq2(1, n), ~tibble::tibble(block = .x,  :
+- fs: Error in loadNamespace(x) : there is no package called ‘fs’
+- generics: Error in purrr::map_dfr(rlang::seq2(1, n), ~tibble::tibble(block = .x,  :
+- glue: there is no package called ‘glue’
+- lifecycle: there is no package called ‘lifecycle’
+- magrittr: there is no package called ‘magrittr’
+- otel: there is no package called ‘otel’
+- pillar: there is no package called ‘pillar’
+- pkgconfig: there is no package called ‘pkgconfig’
+- processx: there is no package called ‘processx’
+- ps: error: there is no package called ‘ps’
+- purrr: Error in loadNamespace(x) : there is no package called ‘purrr’
+- R6: Error in purrr::map_dfr(rlang::seq2(1, n), ~tibble::tibble(block = .x,  :
+- rlang: there is no package called ‘rlang’
+- tibble: there is no package called ‘tibble’
+- tidyselect: Error in purrr::map_dfr(rlang::seq2(1, n), ~tibble::tibble(block = .x,  :
+- vctrs: there is no package called ‘vctrs’
+- withr: Error in loadNamespace(x) : there is no package called ‘withr’
+
+## Benchmark of remotes with a real installation, global installation removed
+
+    Error in `purrr::map()`:
+    ℹ In index: 1.
+    Caused by error in `loadNamespace()`:
+    ! there is no package called ‘remotes’
+    Backtrace:
+         ▆
+    exit status: 1
