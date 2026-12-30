@@ -97,7 +97,8 @@ touchstone needs cli 3.6.1.
   The runner had cli 3.6.6, rlang 1.3.0, vctrs 0.7.4 and pillar 1.11.1 loaded.
   The worker had cli 3.6.0, rlang 1.0.6, vctrs 0.5.2 and pillar 1.8.1.
 - The branches must be installed with the repositories of the snapshot.
-  With current ones, `install_deps(upgrade = "always")` puts all seven dependencies into the library of the branch, in front of the snapshot.
+  With current ones, `install_deps(upgrade = "always")` puts all seven dependencies into the library of the branch.
+  They are then found before those of the snapshot.
 
 ## D. The prototype on pillar and cli
 
@@ -121,7 +122,7 @@ Each figure is the median of 30 fresh processes, in random order, "today" agains
 - 50 ms, `sort()`: 40.8 and 40.9 ms.
   The 95% bootstrap interval of the difference is -1.6% to 2.7%.
 - 1 ms, `sort()`: 1.18 and 1.24 ms.
-  The worker is slower by 1% to 9%, probably because `gc()` has displaced the data from the processor cache.
+  The worker is slower by 1% to 9%; the cause was not examined.
 - Microseconds, `sum()`: 8.4 and 8.3 µs, with an interval of -7% to 7%.
 - Smaller differences than these are not excluded.
   They apply to both branches alike.
