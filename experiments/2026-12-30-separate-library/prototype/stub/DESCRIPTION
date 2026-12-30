@@ -1,0 +1,7 @@
+Package: touchstone
+Title: Stand-In for 'touchstone' in the Benchmark Process
+Version: 0.0.0
+Description: Provides path_pinned_asset() without the dependencies of 'touchstone'.
+License: MIT
+Author: touchstone authors
+Maintainer: touchstone authors <touchstone@example.com>
