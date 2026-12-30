@@ -197,6 +197,43 @@ local({
   # The worker checks where the package was loaded from.
   replace("assert_no_global_installation", function(path_pkg = ".") invisible())
 
+  # Code of the script outside of benchmark_run() runs in this process.
+  # It gets another version than that of a branch if touchstone has loaded the package, or has it in its own library.
+  helper("warn_not_from_branch", function(path_pkg) {
+    pkg <- is_installed(path_pkg)$name
+    path <- find.package(pkg, quiet = TRUE)
+    if (length(path) && !fs::path_has_parent(normalizePath(path[[1]]), normalizePath(dir_touchstone(), mustWork = FALSE))) {
+      cli::cli_warn(c(
+        "Outside of {.fun benchmark_run}, this script uses {.pkg {pkg}} from {.path {path[[1]]}}, not from a branch.",
+        "i" = "Benchmarks are not affected. Move code that needs the branch to {.arg expr_before_benchmark}."
+      ))
+    }
+  })
+
+  replace("branch_install", function(branches = c(
+                                       branch_get_or_fail("GITHUB_BASE_REF"),
+                                       branch_get_or_fail("GITHUB_HEAD_REF")
+                                     ),
+                                     path_pkg = ".",
+                                     install_dependencies = FALSE) {
+    force(branches)
+    gh_cat("::group::Installing branches\n\n")
+    withr::defer(gh_cat("::endgroup::\n"))
+    cli::cli_alert_info("Start installing branches into separate libraries.")
+    libpaths <- purrr::map(branches, branch_install_impl,
+      path_pkg = path_pkg,
+      install_dependencies = install_dependencies
+    ) |>
+      purrr::flatten_chr() |>
+      unique() |>
+      fs::path_abs() |>
+      as.character() |>
+      sort()
+    warn_not_from_branch(path_pkg)
+    cli::cli_alert_success("Completed installations.")
+    invisible(libpaths)
+  })
+
   # With separate libraries, the library of touchstone comes first in the runner,
   # and the head branch remains available to the script.
   replace("local_touchstone_libpath", function(branch, env = parent.frame()) {

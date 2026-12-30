@@ -30,15 +30,17 @@ local({
   }
 
   env <- new.env(parent = globalenv())
-  # Loads and compiles what the clock needs, and measures its overhead.
-  for (i in 1:3) overhead <- time_once(NULL, env)
-
   phase <- "expr_before_benchmark"
+  overhead <- NA_real_
   calls <- NULL
   result <- tryCatch(
     withCallingHandlers(
       {
         eval(job$before, env)
+        # Loading packages leaves garbage; without this, the benchmark pays for collecting it, see e-clock.R.
+        gc()
+        # Loads and compiles what the clock needs, brings it back into the cache after gc(), and measures its overhead.
+        for (i in 1:3) overhead <- time_once(NULL, env)
         phase <- "benchmark"
         list(elapsed = time_once(job$expr, env))
       },

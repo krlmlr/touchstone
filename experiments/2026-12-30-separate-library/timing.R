@@ -19,12 +19,15 @@ worker_proc_time <- gsub("as.numeric(Sys.time())", "proc.time()[[3L]]", fixed = 
 worker_proc_time <- gsub("start <- Sys.time()", "start <- proc.time()", fixed = TRUE, x = worker_proc_time)
 stopifnot(sum(worker != worker_proc_time) == 2)
 
+worker_no_gc <- grep("^ *gc\\(\\)$", worker, invert = TRUE, value = TRUE)
+stopifnot(length(worker_no_gc) == length(worker) - 1)
+
 designs <- list(
   "today" = body_bench(TRUE),
   "bench alone" = body_bench(FALSE),
-  "Sys.time()" = worker,
-  "Sys.time(), touchstone loaded" = c("invisible(loadNamespace('touchstone'))", worker),
-  "proc.time()" = worker_proc_time
+  "worker" = worker,
+  "worker without gc()" = worker_no_gc,
+  "worker with proc.time()" = worker_proc_time
 )
 script_dir <- tempfile("designs")
 dir.create(script_dir)

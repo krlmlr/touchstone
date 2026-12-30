@@ -17,16 +17,15 @@ befores <- list(
   "package and imports loaded before" = function(pkg) bquote(for (p in .(c(imports[[pkg]], pkg))) loadNamespace(p)),
   "called once before" = function(pkg) exprs[[pkg]]
 )
-grid <- expand.grid(pkg = names(exprs), before = names(befores), design = c("today", "Sys.time()"), stringsAsFactors = FALSE)
+grid <- expand.grid(pkg = names(exprs), before = names(befores), design = c("today", "worker"), stringsAsFactors = FALSE)
 reps <- 30
 runs <- run_grid(grid, reps, function(run) time_fresh(run$design, befores[[run$before]](run$pkg), exprs[[run$pkg]], lib("touchstone")))
-runs$design[runs$design == "Sys.time()"] <- "prototype"
 write.csv(transform(runs, elapsed = signif(elapsed, 6)), file.path(exp_dir, "results", "e-preload.csv"), row.names = FALSE, quote = FALSE)
 
 heading("Milliseconds for one evaluation in a fresh process, ", reps, " processes per cell")
 for (pkg in names(exprs)) {
   cat("- `", deparse(exprs[[pkg]]), "`, imports ", paste(imports[[pkg]], collapse = ", "), "\n", sep = "")
-  for (b in names(befores)) for (d in c("today", "prototype")) {
+  for (b in names(befores)) for (d in c("today", "worker")) {
     x <- runs$elapsed[runs$pkg == pkg & runs$before == b & runs$design == d]
     cat("  - ", b, ", ", d, ": median ", ms(median(x)), ", mean ", ms(mean(x)), ", sd ", ms(sd(x)), "\n", sep = "")
   }

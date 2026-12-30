@@ -55,3 +55,12 @@ from <- grep("^runner:", res$out)
 if (length(from)) cat(paste0("    ", res$out[from:length(res$out)]), sep = "\n") else show(res, 20)
 cat("    exit status: ", res$status, "\n", sep = "")
 show_table(path)
+
+heading("Which repositories do the branches need? Contents of the library of a branch, shared library with the snapshot")
+for (name in c("snapshot", "current")) {
+  unlink(file.path(path, "touchstone", "lib"), recursive = TRUE)
+  res <- run_r("touchstone::branch_install()", lib("touchstone"), path, prototype = TRUE, shared = lib("shared-snapshot"), env = refs,
+    repos = list(snapshot = repos_snapshot, current = repos_current)[[name]])
+  ip <- installed.packages(file.path(path, "touchstone", "lib", "main"), noCache = TRUE)
+  cat("- `repos` ", name, ", exit status ", res$status, ": ", paste(ip[, "Package"], ip[, "Version"], collapse = ", "), "\n", sep = "")
+}

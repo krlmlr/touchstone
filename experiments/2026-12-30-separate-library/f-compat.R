@@ -144,6 +144,16 @@ script <- function(pkg, call) {
 }
 once("toy, not a dependency of touchstone, head branch is feature/x", script("toy", "cat('RESULT toy of branch', toy::version(), '\\n')"), 8,
   lib("touchstone"), prototype = TRUE, shared = lib("shared-cli"))
-res <- run_r(script("pillar", "cat('RESULT', getNamespaceInfo('pillar', 'path'), '\\n')"), lib("touchstone"), repo("pillar"),
-  prototype = TRUE, shared = lib("shared-pillar"), env = refs)
-cat("- pillar, a dependency of touchstone: ", sub("^RESULT ", "", grep("^RESULT", res$out, value = TRUE)), "\n", sep = "")
+elsewhere <- function(title, pkg, ...) {
+  unlink(file.path(repo(pkg), "touchstone", "lib"), recursive = TRUE)
+  res <- run_r(script(pkg, sprintf("cat('RESULT', getNamespaceInfo('%s', 'path'), '\\n')", pkg)), ..., wd = repo(pkg), prototype = TRUE)
+  cat("- ", title, ": ", sub("^RESULT ", "", grep("^RESULT", res$out, value = TRUE)), "\n", sep = "")
+  from <- grep("^Warning", res$out)
+  if (length(from)) cat(paste0("    ", res$out[from[[1]]:min(length(res$out), from[[1]] + 5)]), sep = "\n")
+}
+elsewhere("pillar, which touchstone loads", "pillar", lib("touchstone"), shared = lib("shared-pillar"), env = refs)
+elsewhere("gtable, which touchstone has in its library", "gtable", lib("touchstone"), shared = lib("shared-pillar"), env = refs)
+
+heading("The same with one library, head branch is slow")
+elsewhere("pillar, global installation present, first step only", "pillar", lib("ci-with-pillar"), env = c(refs, "TOUCHSTONE_FIRST_STEP=true"))
+elsewhere("gtable, global installation present, first step only", "gtable", lib("ci-with-gtable"), env = c(refs, "TOUCHSTONE_FIRST_STEP=true"))

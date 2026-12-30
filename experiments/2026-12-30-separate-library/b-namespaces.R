@@ -30,3 +30,14 @@ for (name in names(designs)) {
   cat("Seconds for an iteration with an empty benchmark, median (range) of ", n, ": ",
     sprintf("%.2f (%.2f to %.2f)", median(seconds), min(seconds), max(seconds)), "\n", sep = "")
 }
+
+# The alternative that keeps callr: a function that uses base R only
+heading("callr::r() with a function that uses base R only")
+res <- run_r(c(
+  "f <- function() list(ns = loadedNamespaces(), search = search())",
+  "x <- callr::r(f)",
+  sprintf("cat('namespaces:', setdiff(x$ns, %s), '\\n')", paste(deparse(base_pkgs), collapse = "")),
+  "cat('attached:', grep('callr', x$search, value = TRUE), '\\n')",
+  "cat('seconds:', sprintf('%.2f', median(replicate(20, system.time(callr::r(function() NULL))[['elapsed']]))), '\\n')"
+), lib("ci-without-gtable"), path) |> must()
+cat(res$out, sep = "\n")
