@@ -1,6 +1,6 @@
 Thanks for being open to this! Here are the details, backed by an experiment.
 
-**Problem.** touchstone loads its own dependencies in the process that it measures, and it needs them in the same library as the benchmarked package. So they must agree on versions (this issue), and 21 of the 49 packages in touchstone's dependency tree can't be benchmarked at all, among them cli, rlang, vctrs, tibble and pillar: with a global installation `assert_no_global_installation()` stops, and without it touchstone doesn't load.
+**Problem.** touchstone loads its own dependencies in the process that it measures, and it needs them in the same library as the benchmarked package. So they must agree on versions (this issue), and 21 of the 49 packages in touchstone's dependency tree can't be benchmarked at all, among them cli, rlang, vctrs, tibble and pillar: with a global installation `assert_no_global_installation()` stops, and without it touchstone doesn't load or fails later.
 
 **Proposal.** Run the benchmark in a plain `Rscript` process that uses base R only.
 
@@ -13,10 +13,10 @@ Thanks for being open to this! Here are the details, backed by an experiment.
 
 **What the experiment shows** ([record with scripts and results](https://github.com/krlmlr/touchstone/tree/claude/separate-library/experiments/2026-12-30-separate-library), Linux only, with a prototype that replaces functions from outside):
 
-- All 49 packages run. For pillar and cli, with two branches installed from source, an added 50 ms is measured as 50.3 to 51.6 ms.
+- All 49 packages run (in a sweep that copies the packages instead of installing them). For pillar and cli, with two branches installed from source, an added 50 ms is measured as 50.3 to 51.6 ms.
 - pillar 1.8.1 runs with cli 3.6.0 and rlang 1.0.6, while touchstone itself uses cli 3.6.6 and rlang 1.3.0. Today `pak` refuses this installation.
-- 18 packages are loaded before the benchmark today, and only a small stub with the prototype. An iteration takes 0.18 s instead of 0.52 s.
-- `Sys.time()` agrees with `bench::mark()` within the noise for 1 ms and 50 ms, and within a few microseconds for very fast code. Code that allocates a lot gets faster (66 ms instead of 179 ms in one example), because the garbage collector no longer has touchstone's packages to look after.
+- 18 packages are loaded before the benchmark today, and only a small stub and the package's own imports with the prototype. An iteration takes 0.18 s instead of 0.52 s.
+- `Sys.time()` agrees with `bench::mark()` within the noise for 1 ms and 50 ms, and within a few microseconds for very fast code. Code that allocates a lot gets faster (66 ms instead of 179 ms in one example), probably because the garbage collector no longer has touchstone's packages to look after.
 - touchstone's tests pass, except the one for `assert_no_global_installation()`.
 
 **What changes for users.**
@@ -28,7 +28,7 @@ Thanks for being open to this! Here are the details, backed by an experiment.
 
 I haven't tested Windows, macOS, or a real GitHub Actions run.
 
-**Steps.** I'd split this into three small PRs: (1) the script and the check, still with one library, which is enough to benchmark all 49 packages; (2) an option for the library of the dependencies, and the installation in a child process; (3) the second library in the action, which closes this issue.
+**Steps.** I'd split this into three small PRs: (1) the script and the check, still with one library, which is enough to benchmark pillar and cli; (2) an option for the library of the dependencies, and the installation in a child process; (3) the second library in the action, which closes this issue.
 
 **Questions.**
 

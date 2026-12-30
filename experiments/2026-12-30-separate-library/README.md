@@ -14,7 +14,7 @@ Nothing in `R/` changes: [`prototype/`](prototype) replaces functions of the ins
 ## Conclusion
 
 - Today, 21 of the 49 packages in touchstone's dependency tree cannot be benchmarked, among them cli, rlang, vctrs, tibble and pillar.
-  With the prototype, all 49 can.
+  With the prototype, all 49 run, most of them in a sweep that copies the package instead of installing it.
 - For this, a worker process with base R only is enough.
   It needs no second library: the library of the branch is first on the path, so another installation of the package does no harm.
 - A second library is needed only for the case of the issue, dependencies older than touchstone accepts.
@@ -92,7 +92,8 @@ touchstone needs cli 3.6.1.
 [`d-prototype.R`](d-prototype.R), [results](results/d-prototype.txt).
 The branch `slow` sleeps for 50 ms in one function.
 
-- pillar and cli run in three setups: only the worker and the check, the same with the installation in a child process, and separate libraries.
+- pillar and cli run in three setups:
+  only the worker and the check, the same with the installation in a child process, and separate libraries.
   All six report the slowdown, with a difference of 50.3 to 51.6 ms.
   In the last iteration of each, the worker loaded the package from the library of its branch.
 - The sweep of A succeeds for all 49 packages, with one library and the global installation in place.
@@ -191,7 +192,8 @@ All four work today.
 - (a) A function on the search path, with `touchstone::` rewritten in the runner, fails for `touchstone::` in a sourced file.
 - (a') The stub package handles all four, with one namespace without dependencies.
   This is the recommendation.
-- (b) touchstone's library at the end of the path also handles all four, but `touchstone::` then loads 16 namespaces into the measured process.
+- (b) touchstone's library at the end of the path also handles all four.
+  But `touchstone::` then loads 16 namespaces into the measured process.
   With the snapshot of C, it mixes packages of both libraries in one process.
 - (c) Resolving the call in the runner was not tried.
   It has the limit of (a), and cannot evaluate arguments that depend on `expr_before_benchmark`.
@@ -220,7 +222,7 @@ All four work today.
 experiments/2026-12-30-separate-library/run.sh
 ```
 
-It needs Linux with a distribution code name that Posit Package Manager has binaries for, a C and C++ compiler, git and access to the internet.
+It needs a Linux distribution that Posit Package Manager has binaries for, a C and C++ compiler, git and access to the internet.
 It takes about 20 minutes on 4 cores and rewrites [`results/`](results).
 All libraries, the home directory and the Git configuration are temporary,
 the latter also because the credentials package, a dependency of gert, writes to the global Git configuration when it is loaded.
